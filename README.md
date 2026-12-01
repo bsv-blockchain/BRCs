@@ -322,6 +322,7 @@ BRC | Standard
 257  | [Proving Service for Bitcoin Native Tokens, 1Sat Ordinals and BSV-21](./overlays/0257.md)
 258  | [Shareable References and a URI Scheme for the Metanet](./peer-to-peer/0258.md)
 259  | [Address-Bound Ownership Proof with Bitcoin Signed Message](./peer-to-peer/0259.md)
+260  | [Quantum-Migration Outputs: A Hidden Hash-Based Key and a Hybrid Spend](./scripts/0260.md)
 263  | [Wallet Version Strings with Capability Flags](./wallet/0263.md)
 300  | [Sponsored Onboarding and Wallet Choice](./apps/0300.md)
 325  | [User-Initiated Browser Permission Requests for Wallet Discovery](./wallet/0325.md)
