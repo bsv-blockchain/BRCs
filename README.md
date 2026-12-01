@@ -302,6 +302,7 @@ BRC | Standard
 237  | [Payment Evidence Statements for BREAD and BEEF](./transactions/0237.md)
 238  | [Deterministic, Recoverable Derivation Values for BRC-29 Payments](./payments/0238.md)
 239  | [Canonical JSON for Signed Objects](./peer-to-peer/0239.md)
+240  | [Merkle Path Verification Rules for SPV Verifiers](./transactions/0240.md)
 246  | [Session Upgrade: BRC-33 Messages over WebRTPay](./peer-to-peer/0246.md)
 247  | [Identity-Key Issuer Attestation](./peer-to-peer/0247.md)
 248  | [Offline Issuer Identity Packages](./peer-to-peer/0248.md)

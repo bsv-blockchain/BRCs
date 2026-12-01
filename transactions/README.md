@@ -42,3 +42,4 @@ BRC | Standard
 158  | [Outpoint BEEF](./0158.md)
 233  | [Subject BEEF](./0233.md)
 237  | [Payment Evidence Statements for BREAD and BEEF](./0237.md)
+240  | [Merkle Path Verification Rules for SPV Verifiers](./0240.md)
