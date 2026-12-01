@@ -32,4 +32,5 @@ BRC | Standard
 247  | [Identity-Key Issuer Attestation](./0247.md)
 248  | [Offline Issuer Identity Packages](./0248.md)
 258  | [Shareable References and a URI Scheme for the Metanet](./0258.md)
+259  | [Address-Bound Ownership Proof with Bitcoin Signed Message](./0259.md)
 369  | [Keyed Content and Conditional Key Release](./0369.md)
