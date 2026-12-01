@@ -324,6 +324,7 @@ BRC | Standard
 259  | [Address-Bound Ownership Proof with Bitcoin Signed Message](./peer-to-peer/0259.md)
 260  | [Quantum-Migration Outputs: A Hidden Hash-Based Key and a Hybrid Spend](./scripts/0260.md)
 261  | [Domain-Separated Signing Preimages for Structured Records](./peer-to-peer/0261.md)
+262  | [What Bitcoin Owes the Person Who Wasn’t There](./opinions/0262.md)
 263  | [Wallet Version Strings with Capability Flags](./wallet/0263.md)
 300  | [Sponsored Onboarding and Wallet Choice](./apps/0300.md)
 325  | [User-Initiated Browser Permission Requests for Wallet Discovery](./wallet/0325.md)
