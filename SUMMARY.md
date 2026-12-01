@@ -253,6 +253,7 @@
 * [Offline Issuer Identity Packages](./peer-to-peer/0248.md)
 * [Shareable References and a URI Scheme for the Metanet](./peer-to-peer/0258.md)
 * [Address-Bound Ownership Proof with Bitcoin Signed Message](./peer-to-peer/0259.md)
+* [Domain-Separated Signing Preimages for Structured Records](./peer-to-peer/0261.md)
 * [Keyed Content and Conditional Key Release](./peer-to-peer/0369.md)
 
 ## Key Derivation
