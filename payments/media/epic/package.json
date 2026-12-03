@@ -1,0 +1,16 @@
+{
+  "name": "brc-265-epic-conformance",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test core.test.mjs"
+  },
+  "dependencies": {
+    "@bsv/sdk": "2.8.10",
+    "@ipld/dag-cbor": "11.0.0",
+    "multiformats": "14.0.8"
+  }
+}
