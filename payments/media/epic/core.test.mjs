@@ -4,7 +4,7 @@ import { createHash, createCipheriv } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { encode } from '@ipld/dag-cbor'
 import { PrivateKey, KeyDeriver, EncryptedMessage, ProtoWallet } from '@bsv/sdk'
-import { decodeCode, encodeCode, encodeBinary, payloadDigest, readRegistration, decodeMessage, resolutionResult } from './core.mjs'
+import { decodeCode, encodeCode, encodeBinary, payloadDigest, readRegistration, decodeMessage, readPolicyRequired, resolutionResult } from './core.mjs'
 import { decodeCanonical, DagFloat } from './canonical.mjs'
 
 const spec = readFileSync(new URL('../../0265.md', import.meta.url), 'utf8')
@@ -223,4 +223,33 @@ test('maker verifies the taker-signed deadline and exact fill across a facilitat
   await assert.rejects(() => verify({...fill, until:fill.until + 1}))
   await assert.rejects(() => verify({...fill, wantReceipt:fill.giveReceipt}))
   await assert.rejects(() => verify({...fill, attempt:Buffer.alloc(32)}))
+})
+
+test('policy-required preparation and status carry the complete §7.1 request; a poll returns its exact map', () => {
+  const pub = n => B(new PrivateKey(n).toPublicKey().toString())
+  const ctx = { code: Buffer.alloc(20, 1), attempt: Buffer.alloc(32, 2), profile: uri('bsv-pay'), option: false }
+  const p = { op: 'policy', code: ctx.code, attempt: ctx.attempt, profile: ctx.profile,
+    challenge: Buffer.alloc(32, 3), subject: pub(2), verifier: pub(3),
+    requirements: [{ type: Buffer.alloc(32, 4), fields: ['name'] }], certifiers: [pub(4)],
+    policyId: Buffer.alloc(32, 5), purpose: 'Verify name', retention: 'Session only', expires: 2000000000 }
+  const reply = { code: ctx.code, attempt: ctx.attempt, state: 'policy-required', rev: 1, challenge: p }
+  const raw = encode(reply), digest = sha(raw).toString('hex')
+  assert.equal(raw.length, 570)
+  assert.equal(digest, 'c1ff73f39f2c280095e4a67c269b34b56e16c75f6bdea2004ca791844f636edb')
+  assert.ok(spec.includes(digest))
+  assert.deepEqual(encode(readPolicyRequired(raw, ctx)), encode(p))
+  const option = { ...reply, profile: ctx.profile }
+  assert.deepEqual(encode(readPolicyRequired(encode(option), {...ctx, option: true})), encode(p))
+  for (const changed of [
+    { ...reply, ...p }, { ...reply, challenge: encode(p) }, { ...reply, challenge: p.challenge },
+    { ...reply, challenge: null }, { ...reply, rev: 0 }, { ...reply, code: Buffer.alloc(20) },
+    { ...reply, challenge: { ...p, code: Buffer.alloc(20) } },
+    { ...reply, challenge: { ...p, attempt: Buffer.alloc(32) } },
+    { ...reply, challenge: { ...p, profile: uri('expiring-pay') } }, option
+  ]) assert.throws(() => readPolicyRequired(encode(changed),ctx))
+  assert.throws(() => readPolicyRequired(raw,{...ctx,option:true}))
+  const retry = structuredClone(reply)
+  assert.deepEqual(encode(readPolicyRequired(encode(retry),ctx,raw)),encode(p))
+  retry.challenge.expires--
+  assert.throws(() => readPolicyRequired(encode(retry),ctx,raw), /inconsistent/)
 })

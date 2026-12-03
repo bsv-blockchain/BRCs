@@ -150,3 +150,26 @@ export function resolutionResult(results, knownConflict = false) {
   }
   return { state: allEmpty ? 'not-found' : 'indeterminate' }
 }
+
+// Framing check for §7.1. The caller separately validates the complete policy,
+// authenticated session, consent and currency before acting on its contents.
+export function readPolicyRequired(raw, {code, attempt, profile, option}, previousRaw) {
+  const outer = decodeMessage(raw)
+  const outerKeys = ['code', 'attempt', 'state', 'rev', 'challenge', ...(option ? ['profile'] : [])]
+  const hasExactly = (m, keys) => isMap(m) && Object.keys(m).length === keys.length &&
+    keys.every(k => Object.hasOwn(m, k))
+  requireValue(hasExactly(outer, outerKeys) && outer.state === 'policy-required' &&
+    Number.isSafeInteger(outer.rev) && outer.rev > 0, 'invalid policy-required envelope')
+  const equal = (left, right, n) => bytes(left, n) && bytes(right, n) && Buffer.from(left).equals(right)
+  requireValue(equal(outer.code, code, 20) && equal(outer.attempt, attempt, 32) &&
+    (!option || outer.profile === profile), 'incorrect outer attempt')
+  const p = outer.challenge
+  requireValue(hasExactly(p, ['op','code','attempt','profile','challenge','subject','verifier',
+    'requirements','certifiers','policyId','purpose','retention','expires']) && p.op === 'policy' &&
+    bytes(p.challenge, 32) && equal(p.code, code, 20) && equal(p.attempt, attempt, 32) &&
+    p.profile === profile, 'incorrect nested policy')
+  if (previousRaw !== undefined && decodeMessage(previousRaw).rev === outer.rev) {
+    requireValue(Buffer.from(raw).equals(previousRaw), 'inconsistent policy-required revision')
+  }
+  return p
+}
