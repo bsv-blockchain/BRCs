@@ -36,3 +36,4 @@ BRC | Standard
 235  | [Paymail Public Profile Lookup](./0235.md)
 238  | [Deterministic, Recoverable Derivation Values for BRC-29 Payments](./0238.md)
 256  | [Cross-Chain Atomic Swaps Between Wallets](./0256.md)
+265  | [Everett Payment and Invoice Code (EPIC)](./0265.md)

@@ -329,6 +329,7 @@ BRC | Standard
 262  | [What Bitcoin Owes the Person Who Wasn’t There](./opinions/0262.md)
 263  | [Wallet Version Strings with Capability Flags](./wallet/0263.md)
 264  | [Quantum-Resistant Wallet Hygiene](./wallet/0264.md)
+265  | [Everett Payment and Invoice Code (EPIC)](./payments/0265.md)
 300  | [Sponsored Onboarding and Wallet Choice](./apps/0300.md)
 325  | [User-Initiated Browser Permission Requests for Wallet Discovery](./wallet/0325.md)
 326  | [Wallet Failure Presentation](./wallet/0326.md)
