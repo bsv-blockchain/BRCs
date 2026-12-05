@@ -224,6 +224,9 @@ def suite():
             assert point(tx.inputs[0]) == point(tx2.inputs[0])
         else:
             assert set(map(point, tx.inputs)).isdisjoint(map(point, tx2.inputs))
+            assert tx2.outputs == tx.outputs
+            for i, offer in enumerate(offers[2:]):
+                check("basic disjoint payout input " + str(i), tx2, i, offer[1], True)
         bad = deepcopy(tx)
         bad.outputs[0].value += 1
         check(mode + " changed destination value", bad, off, prevs[off], False)
@@ -240,6 +243,18 @@ def suite():
         bad.inputs.append(input_for(bytes.fromhex("55" * 32) + ZERO))
         check(mode + " added input with original witness", bad, off, prevs[off], not once)
         if not once:
+            extra = PrivateKey.from_int(16)
+            extra_pub = extra.public_key.to_bytes()
+            prev = TxOutput(100, pay_script(extra_pub))
+            excess = deepcopy(tx)
+            excess.inputs.append(input_for(bytes.fromhex("52" * 32) + ZERO))
+            excess.inputs[-1].script_sig = witness(sign_full(excess, 2, prev, extra), extra_pub)
+            assert sum(x.value for x in prevs) + prev.value - sum(x.value for x in excess.outputs) == 150
+            assert excess.outputs == tx.outputs
+            assert [point(i) for i in excess.inputs[:2]] == [point(i) for i in tx.inputs]
+            for i, source in enumerate([*prevs, prev]):
+                check("basic added fee preserves original authorization " + str(i),
+                      excess, i, source, True)
             small = template(terms, marker, [offers[0][0]])
             small.inputs[0].script_sig = witness(offers[0][3], offers[0][2])
             check(mode + " partial signature valid in isolation", small, 0, offers[0][1], True)

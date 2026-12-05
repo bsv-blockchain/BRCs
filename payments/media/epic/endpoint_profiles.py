@@ -2,6 +2,8 @@
 The caller verifies introductions, certificate decisions, signatures, token proofs,
 DNS/peer authentication and active chain state as required by the selected profile.
 """
+from base64 import b64encode
+from hmac import digest
 import ipaddress
 import re
 from urllib.parse import urlsplit
@@ -11,7 +13,10 @@ from bitcoinx import PublicKey, base58_decode_check, base58_encode_check, push_i
 BASE = 'https://brc.dev/epic/v1/'
 NATIVE_MAX = 2_100_000_000_000_000
 COLOR_MAX = (1 << 64) - 1
+CURVE_ORDER = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141
+ANYONE = bytes.fromhex('0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798')
 ADDRESSED = {'bsv-invoice', '1color-invoice'}
+REUSABLE_ENDPOINT = {'bsv-pay', 'expiring-pay'}
 FIELDS = {
     'bsv-pay': set(),
     'bsv-invoice': {'payer', 'amount', 'expires', 'settleKey', 'cancelKey'},
@@ -32,6 +37,17 @@ def point(key):
     insist(isinstance(key, bytes) and len(key) == 33 and key[0] in (2, 3), 'public key')
     PublicKey.from_bytes(key)
     return key
+
+
+def cancellation_suffix(payee, c):
+    """Derive the payee's public child using BRC-43's publicly known scalar 1."""
+    point(payee)
+    insist(payee != ANYONE and isinstance(c, bytes) and len(c) == 36, 'cancellation terms')
+    invoice = b'2-epic reusable cancellation-' + b64encode(c)
+    # ECDH(payee, 1) is payee itself; BRC-42 uses its compressed encoding.
+    tweak = int.from_bytes(digest(payee, invoice, 'sha256'), 'big') % CURVE_ORDER
+    key = PublicKey.from_bytes(payee).add(tweak.to_bytes(32, 'big')).to_bytes()
+    return push_item(key) + b'\xac'
 
 
 def decimal(value, maximum):
@@ -64,7 +80,7 @@ def endpoint(value):
     raise ValueError('expected DNS hostname')
 
 
-def effective_terms(terms, suffix, *, now, address_pattern=None):
+def effective_terms(terms, suffix, *, now, c=None, address_pattern=None):
     """Validate plaintext terms and the profile suffix at a signing decision.
     For Legacy Address, supply the exact BRC-234 address pattern at the verified
     active stage. Lack of an applicable, independently established stage fails.
@@ -98,6 +114,8 @@ def effective_terms(terms, suffix, *, now, address_pattern=None):
     if 'expires' in terms:
         deadline = terms['expires']
         insist(type(deadline) is int and 0 < deadline < (1 << 53) and now < deadline, 'expiry')
+    if name in REUSABLE_ENDPOINT:
+        insist(suffix == cancellation_suffix(terms['payee'], c), 'reusable cancellation lock')
     if name in ADDRESSED:
         settle, cancel = point(terms['settleKey']), point(terms['cancelKey'])
         point(terms['payer'])
