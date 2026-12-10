@@ -1,46 +1,142 @@
-# BRC: Bitcoin Request for Comments
+<div align="center">
 
-A repository for submitting, discussing, sharing, and indexing technical proposals for use across the Bitcoin ecosystem. Data models, user interfaces, script templates, encoding formats, communication protocols, and constructive critique of existing industry practice are all welcome. The goal is to provide a platform for sharing ideas without any bureaucratic overhead.
+# BRC
 
-## Contributing
+**Technical proposals for the BSV Blockchain.**
 
-Contributions from all builders are welcome and encouraged. To propose a new BRC, fork the repo and create a new markdown file using [EXAMPLE.md](./EXAMPLE.md) as the template. The common structure is outlined below, which is a guideline to aid you rather than a strict requirement. Once your proposal is ready to share, submit a pull request so that others can review and discuss it.
+A repository for submitting, discussing, sharing, and indexing technical proposals for the BSV Blockchain.<br/>
+Data models, user interfaces, script templates, encoding formats, communication protocols, and constructive critique of existing industry practice are all welcome.
 
-To participate in discussions about existing proposals, simply open an issue and link back to the BRC file in question.
+<br/>
 
-For protocol, basket and certificate descriptions in wallet registries, see the
-[registry submission and maintenance guide](./REGISTRY_SUBMISSIONS.md). Start with
-the BRC process, then request inclusion from the desired operator. Registry
-metadata is optional and is not permission to use a protocol.
+<a href="https://github.com/bsv-blockchain/BRCs/blob/master/LICENSE"><img src="https://img.shields.io/github/license/bsv-blockchain/BRCs?style=flat-square&color=blue" alt="Apache License 2.0"></a>
 
-## Iterative improvement
+<br/>
 
-We believe in encouraging discussion and iterative improvement of proposals, resulting in incremental improvement within the bounds of the Bitcoin protocol. We welcome suggestions for improvement and are committed to working with contributors to improve proposals and ensure that they align with our guidelines.
+<table align="center" border="0">
+  <tr>
+    <td align="right">
+       <code>CI / CD</code> &nbsp;&nbsp;
+    </td>
+    <td align="left">
+       <a href="https://github.com/bsv-blockchain/BRCs/actions/workflows/sync-readme.yml"><img src="https://img.shields.io/github/actions/workflow/status/bsv-blockchain/BRCs/sync-readme.yml?branch=master&label=map%20sync&logo=github&style=flat-square" alt="Short-link sync"></a>
+       <a href="https://github.com/bsv-blockchain/BRCs/commits/master"><img src="https://img.shields.io/github/last-commit/bsv-blockchain/BRCs?style=flat-square&logo=git&logoColor=white&label=last%20update" alt="Last commit"></a>
+    </td>
+    <td align="right">
+       &nbsp;&nbsp;&nbsp;&nbsp; <code>Quality</code> &nbsp;&nbsp;
+    </td>
+    <td align="left">
+       <a href="https://github.com/bsv-blockchain/BRCs/actions/workflows/check-brc-redirect-map.yml"><img src="https://img.shields.io/github/actions/workflow/status/bsv-blockchain/BRCs/check-brc-redirect-map.yml?branch=master&label=map%20check&logo=github&style=flat-square" alt="Short-link map check"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="right">
+       <code>Community</code> &nbsp;&nbsp;
+    </td>
+    <td align="left" colspan="3">
+       <a href="https://github.com/bsv-blockchain/BRCs/graphs/contributors"><img src="https://img.shields.io/github/contributors/bsv-blockchain/BRCs?style=flat-square&color=orange" alt="Contributors"></a>
+       <a href="https://github.com/bsv-blockchain/BRCs/discussions"><img src="https://img.shields.io/github/discussions/bsv-blockchain/BRCs?style=flat-square" alt="Discussions"></a>
+    </td>
+  </tr>
+</table>
 
-**Note** that substantial revisions to standards (beyond fixing typos, adding context or wording) should go into a new standard that extends or revises the old one, so as not to disrupt existing implementations.
+</div>
 
-We look forward to your contributions and helping to create a world where transactions are seamlessly formed, and applications interact with each other with ease.
+<br/>
+<br/>
 
-Read more about areas of interest on [OpenStandards.cash](https://openstandards.cash)
+<div align="center">
 
-## Current implementation map
+### <code>Project Navigation</code>
 
-The standards in this repository are vendor-neutral. Current BSV Association reference implementations include:
+</div>
 
-- `@bsv/sdk` for TypeScript SDK primitives, transactions, identities, overlays, storage, and the BRC-100 `WalletClient` interface.
-- `@bsv/wallet-toolbox` for BRC-100 wallet storage, services, signing, monitoring, and wallet implementation tooling.
-- BSV Desktop and BSV Browser as BSV Association reference wallet/browser applications for the BRC-100 interface.
-- Overlay service implementations in [`bsv-blockchain/ts-stack`](https://github.com/bsv-blockchain/ts-stack/tree/main/packages/overlays), including the `overlay` and `overlay-express` packages, and related overlay example repositories.
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+       ⚡&nbsp;<a href="#-quick-start"><code>Quick&nbsp;Start</code></a>
+    </td>
+    <td align="center" width="33%">
+       ✨&nbsp;<a href="#-features"><code>Features</code></a>
+    </td>
+    <td align="center" width="33%">
+       🧭&nbsp;<a href="#-how-it-works"><code>How&nbsp;It&nbsp;Works</code></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+       📚&nbsp;<a href="#-documentation"><code>Documentation</code></a>
+    </td>
+    <td align="center">
+       📌&nbsp;<a href="#-current-implementation-map"><code>Implementation&nbsp;Map</code></a>
+    </td>
+    <td align="center">
+       🧪&nbsp;<a href="#-examples"><code>Examples</code></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+       🧰&nbsp;<a href="#-development"><code>Development</code></a>
+    </td>
+    <td align="center">
+       🤝&nbsp;<a href="#-contributing"><code>Contributing</code></a>
+    </td>
+    <td align="center">
+       📜&nbsp;<a href="#-standards"><code>Standards</code></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3">
+       📝&nbsp;<a href="#-license"><code>License</code></a>
+    </td>
+  </tr>
+</table>
 
-Vendor distributions can implement the same standards with their own branding and hosted service defaults. Examples include Babbage's Metanet Desktop / Metanet Explorer as well as the Hudos Browser built by Matt Archbold.
+<br/>
+<br/>
 
-## Structure
+**This repository is for builders who write proposals and for implementers who follow them. The standards are vendor-neutral. The goal is to provide a platform for sharing ideas without any bureaucratic overhead. Use the directory README files and in-spec status notes to determine which documents currently define interoperable behavior in a given area. Where a newer BRC narrows, extends, or authoritatively re-specifies behavior, implementers should follow the newer normative document rather than inferring precedence from chronology alone. The full index is [below](#-standards). Read more about areas of interest on [OpenStandards.cash](https://openstandards.cash).**
+
+<br/>
+
+## ⚡ Quick Start
+
+Contributions from all builders are welcome and encouraged.
+
+To propose a new BRC, fork the repo and create a new markdown file using [EXAMPLE.md](./EXAMPLE.md) as the template. The common structure, outlined in [How It Works](#-how-it-works), is a guideline to aid you rather than a strict requirement. Once your proposal is ready to share, submit a pull request so that others can review and discuss it.
+
+To participate in discussions about existing proposals, simply open an [issue](https://github.com/bsv-blockchain/BRCs/issues) and link back to the BRC file in question.
+
+For protocol, basket and certificate descriptions in wallet registries, see the [registry submission and maintenance guide](./REGISTRY_SUBMISSIONS.md). Start with the BRC process, then request inclusion from the desired operator. Registry metadata is optional and is not permission to use a protocol.
+
+<br/>
+
+## ✨ Features
+
+Proposals in this repository may cover:
+
+- Data models
+- User interfaces
+- Script templates
+- Encoding formats
+- Communication protocols
+- Constructive critique of existing industry practice
 
 The BRCs repository is organized into directories, each representing a different category of proposal. Categories may include, but are not limited to:
 
 - Transaction Templates
 - Bitcoin Script Templates
 - Communication Protocols
+
+Each category index is linked from [Documentation](#-documentation).
+
+<br/>
+
+## 🧭 How It Works
+
+This repository contains both active interoperability specifications and historical design context.
+
+Use the directory README files and in-spec status notes to determine which documents currently define interoperable behavior in a given area. Where a newer BRC narrows, extends, or authoritatively re-specifies behavior, implementers should follow the newer normative document rather than inferring precedence from chronology alone.
 
 Each proposal should be written as a markdown file and should loosely adhere to the following:
 
@@ -56,15 +152,86 @@ Each proposal should be written as a markdown file and should loosely adhere to 
 
 Things that help depict and understand the document, such as media, may also be added in a media subdirectory where appropriate.
 
-Refer to the [Banana-Powered Bitcoin Wallet Control Protocol](./EXAMPLE.md) for a fun example template you can copy when proposing your own standards.
+<br/>
 
-## Interpreting the Repository
+## 📚 Documentation
 
-This repository contains both active interoperability specifications and historical design context.
+Category directories, and what each one says it contains:
 
-Use the directory README files and in-spec status notes to determine which documents currently define interoperable behavior in a given area. Where a newer BRC narrows, extends, or authoritatively re-specifies behavior, implementers should follow the newer normative document rather than inferring precedence from chronology alone.
+| Directory | Scope |
+| --- | --- |
+| [Apps](./apps/README.md) | Schemas, templates, and conventions related to BSV app development. |
+| [Wallet](./wallet/README.md) | Standards for controlling, interfacing with and extending Bitcoin wallets. |
+| [Transactions](./transactions/README.md) | Standards for representing and conveying data associated with Bitcoin transactions, and templates for specific types of transactions. |
+| [Scripts](./scripts/README.md) | Standards for representing and conveying scripts written in the Bitcoin Scripting Language, pseudo-opcodes, and templates for specific types of scripts. |
+| [Payments](./payments/README.md) | Standards relating to protocols for exchanging payments in various contexts. |
+| [Overlay networks](./overlays/README.md) | Standards for creating and interacting with overlay networks generally, and protocols for specific overlay networks. |
+| [Peer-to-peer](./peer-to-peer/README.md) | Standards relating to protocols that facilitate the peer-to-peer exchange of messages, methods for establishing communications channels, and methods for authenticating peers. |
+| [Tokens](./tokens/README.md) | Standards for defining and interacting with various forms of Bitcoin tokens. |
+| [Key derivation](./key-derivation/README.md) | Standards related to various methods of deriving child cryptographic keys from parent keys. |
+| [Outpoints](./outpoints/README.md) | Standards for representing, synchronizing, and storing Bitcoin transaction outpoints. |
+| [State machines](./state-machines/README.md) | Standards for methods of implementing state machines and event chains scalably on the Bitcoin network. |
+| [Opinions](./opinions/README.md) | Opinions that do not necessarily constitute a specific technical standard or protocol specification, but which still warrant inclusion and further discussion. |
+| [sCrypt](./sCrypt/README.md) | Programs written in the sCrypt programming language. Nothing here yet. |
 
-## Standards
+[SUMMARY.md](./SUMMARY.md) is the chapter list of the same proposals. The worked template is [EXAMPLE.md](./EXAMPLE.md). Registry listings are described in [REGISTRY_SUBMISSIONS.md](./REGISTRY_SUBMISSIONS.md). Read more about areas of interest on [OpenStandards.cash](https://openstandards.cash).
+
+<br/>
+
+## 📌 Current implementation map
+
+The standards in this repository are vendor-neutral. Current BSV Association reference implementations include:
+
+- `@bsv/sdk` for TypeScript SDK primitives, transactions, identities, overlays, storage, and the BRC-100 `WalletClient` interface.
+- `@bsv/wallet-toolbox` for BRC-100 wallet storage, services, signing, monitoring, and wallet implementation tooling.
+- BSV Desktop and BSV Browser as BSV Association reference wallet/browser applications for the BRC-100 interface.
+- Overlay service implementations in [`bsv-blockchain/ts-stack`](https://github.com/bsv-blockchain/ts-stack/tree/main/packages/overlays), including the `overlay` and `overlay-express` packages, and related overlay example repositories.
+
+Vendor distributions can implement the same standards with their own branding and hosted service defaults. Examples include Babbage's Metanet Desktop / Metanet Explorer as well as the Hudos Browser built by Matt Archbold.
+
+<br/>
+
+## 🧪 Examples
+
+Refer to the [Banana-Powered Bitcoin Wallet Control Protocol](./EXAMPLE.md) for a fun example template you can copy when proposing your own standards. It walks through a title, authors, abstract, motivation, specification, implementations, and references.
+
+Documents that already existed before the repository may not follow these requirements. Media that helps depict and understand a document may live in a media subdirectory where appropriate.
+
+<br/>
+
+## 🧰 Development
+
+Pull requests, and pushes to `master`, run the short-link map check from [check-brc-redirect-map.yml](./.github/workflows/check-brc-redirect-map.yml):
+
+```bash
+python3 scripts/brc_redirect_map.py check
+```
+
+The check reads every numbered `NNNN.md` file and the index rows in this README. When a number has both a file and a row, the row's path has to match the file. Numbers that appear only in the README, such as [BRC-0](./EXAMPLE.md), are taken from those rows.
+
+Keep each index row in [Standards](#-standards) on its own line, in the form `number | [title](./path.md)`. A push to `master` also runs [sync-readme.yml](./.github/workflows/sync-readme.yml), which publishes that map.
+
+<br/>
+
+## 🤝 Contributing
+
+Contributions from all builders are welcome and encouraged. To propose a new BRC, fork the repo and create a new markdown file using [EXAMPLE.md](./EXAMPLE.md) as the template. The common structure outlined in [How It Works](#-how-it-works) is a guideline to aid you rather than a strict requirement. Once your proposal is ready to share, submit a pull request so that others can review and discuss it.
+
+To participate in discussions about existing proposals, simply open an [issue](https://github.com/bsv-blockchain/BRCs/issues) and link back to the BRC file in question.
+
+For protocol, basket and certificate descriptions in wallet registries, see the [registry submission and maintenance guide](./REGISTRY_SUBMISSIONS.md). Start with the BRC process, then request inclusion from the desired operator. Registry metadata is optional and is not permission to use a protocol.
+
+### Iterative improvement
+
+We believe in encouraging discussion and iterative improvement of proposals, resulting in incremental improvement within the bounds of the Bitcoin protocol. We welcome suggestions for improvement and are committed to working with contributors to improve proposals and ensure that they align with our guidelines.
+
+**Note** that substantial revisions to standards (beyond fixing typos, adding context or wording) should go into a new standard that extends or revises the old one, so as not to disrupt existing implementations.
+
+We look forward to your contributions and helping to create a world where transactions are seamlessly formed, and applications interact with each other with ease.
+
+<br/>
+
+## 📜 Standards
 
 BRC | Standard
 -----|------------------
@@ -319,10 +486,13 @@ BRC | Standard
 369  | [Keyed Content and Conditional Key Release](./peer-to-peer/0369.md)
 370  | [Sealed 1Sat Ordinal Reveal](./tokens/0370.md)
 
-## License
 
-Everything in this repository is subject to the [Apache License 2.0](LICENSE).
+<br/>
 
-## Terms and Conditions
+## 📝 License
+
+Everything in this repository is subject to the [Apache License 2.0](LICENSE). Copyright 2023-2026 BSV Association is recorded in [NOTICE](NOTICE). The patent statement is in [PATENTS](PATENTS).
+
+### Terms and Conditions
 
 [Terms and Conditions](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FfVclCmeRPossA1a4BKh5%2Fuploads%2FjrLiRFSSc78VORRVpyOT%2FTerms%20of%20Use%20BSVA%20Blockchain.pdf?alt=media&token=95fa409e-2017-4503-9b38-f4951b4960df)
