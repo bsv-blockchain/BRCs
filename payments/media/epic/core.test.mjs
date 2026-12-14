@@ -14,8 +14,9 @@ const seq = n => Buffer.from(Array.from({ length: n }, (_, i) => i))
 const uri = last => 'https://brc.dev/epic/v1/' + last
 const g = PrivateKey.fromHex('01').toPublicKey().toString()
 const c = Buffer.concat([seq(32), B('07000000')])
-const basic = { c, e: B('01ee'), p: { profile: uri('bsv-pay'), payee: B(g), url: 'https://pay.example/epic' } }
-const suffix = B('21' + g + 'ac')
+const reusableIssuer = new KeyDeriver(PrivateKey.fromHex('03'))
+const basic = { c, e: B('0240'), p: { profile: uri('bsv-pay'), payee: B(reusableIssuer.identityKey), url: 'https://pay.example/epic' } }
+const suffix = B('2102b4ade95863bf837bf34550db0adad658b64635edff87bf9b7963ab5e0a51aaeeac')
 function push(data) {
   const len = data.length
   let header
@@ -39,12 +40,19 @@ test('published BSV Pay payload, index query, shortened text, binary QR and alia
   const entry = output(raw)
   assert.ok(entry.script.subarray(0, 2).equals(B('4ca1')))
   assert.deepEqual(readRegistration(entry).suffix, suffix)
+  const protocol = [2, 'epic reusable cancellation']
+  const keyID = c.toString('base64')
+  const publicChild = new KeyDeriver('anyone').derivePublicKey(protocol, keyID, reusableIssuer.identityKey)
+  const issuerChild = reusableIssuer.derivePublicKey(protocol, keyID, 'anyone', true)
+  assert.equal(publicChild.toString(), issuerChild.toString())
+  assert.deepEqual(suffix, B('21' + publicChild.toString() + 'ac'))
+  assert.ok(spec.includes('75' + suffix.toString('hex')))
   const hex = entry.digest.toString('hex')
-  assert.equal(hex, 'd2ca5574c1697ca902cc6e4fe7aa807f9b91ae00')
+  assert.equal(hex, '1fc0f70dae1ee029d0b56a73d5fa5aab0a0e3200')
   assert.ok(spec.includes('"hash": "' + hex + '"'))
-  assert.equal(encodeCode(entry.digest, 'epic'), 'epic:fbCRMdHGCwQxEos99FNqVcgfPK')
+  assert.equal(encodeCode(entry.digest, 'epic'), 'epic:6pAawKp4tJXTqnPF6v7oenjrUq')
   assert.equal(encodeBinary(entry.digest, 'epic').toString('hex'), '45504943' + hex.slice(0, -2))
-  assert.throws(() => decodeCode('epic:3wKwQW38n7hAiowrJwQTP3JW4RUT'))
+  assert.throws(() => decodeCode('epic:SfBJnn2k9SMTUKKBF7T2unt9Pps'))
 })
 
 test('text and binary retain zero prefixes, case and scheme boundary', () => {

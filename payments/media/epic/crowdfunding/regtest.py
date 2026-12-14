@@ -295,7 +295,7 @@ def run(container):
             return parent, topic(parent.hex_hash())[n] if color else None
 
         packets = []
-        for i in range(2):
+        for i in range(2 if once else 4):
             key, sig = pledge(terms, issue, refs[i], donors[i], terms["expires"] - 1, resolve)
             packets.append(
                 encode_offer(chain, code, marker, refs[i], key, sig, source_proof, color_proof)
@@ -304,12 +304,23 @@ def run(container):
         offers = [
             decode_offer(raw, terms, chain, code, marker, verify_artifacts)[0] for raw in packets
         ]
-        final = assemble(terms, issue, offers, terms["expires"] - 1, resolve)
+        final = assemble(terms, issue, offers[:2], terms["expires"] - 1, resolve)
         submit(final)
         output = rpc("gettxout", final.hex_hash(), 0)
         assert output["scriptPubKey"]["hex"] == target(terms).script_pubkey.to_hex()
         assert int(output["value"] * 100_000_000) == (1 if color else 100_000)
         assert bool(rpc("gettxout", issue.hex_hash(), 0)) == (not once)
+        second_settlement = None
+        if not once:
+            second = assemble(terms, issue, offers[2:], terms["expires"] - 1, resolve)
+            assert set(map(point, final.inputs)).isdisjoint(map(point, second.inputs))
+            assert second.outputs == final.outputs
+            submit(second)
+            second_settlement = second.hex_hash()
+            assert rpc("gettxout", final.hex_hash(), 0)["confirmations"] >= 2
+            assert rpc("gettxout", second_settlement, 0)["confirmations"] >= 1
+            assert all(not rpc("gettxout", deposits.hex_hash(), i) for i in range(4))
+            assert rpc("gettxout", issue.hex_hash(), 0)
         if color:
             assert topic(final.hex_hash()) == {0: 100_000}
             assert sum(contributions) == 200_000
@@ -325,6 +336,7 @@ def run(container):
                 mode=mode,
                 issue=issue.hex_hash(),
                 settlement=final.hex_hash(),
+                disjointBasicSettlement=second_settlement,
                 confirmations=output["confirmations"],
                 tokenUnits=topic(final.hex_hash())[0] if color else None,
             )

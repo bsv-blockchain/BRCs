@@ -1,5 +1,6 @@
 """Cross-profile effective terms, signature roles and byte-boundary regressions."""
 from copy import deepcopy
+from hmac import digest
 from pathlib import Path
 import re
 import unittest
@@ -8,12 +9,14 @@ import cbor2
 from bitcoinx import (InterpreterError, InterpreterLimits, MinerPolicy, PrivateKey, Script,
                       SigHash, Tx, TxInput, TxInputContext, TxOutput, base58_encode_check,
                       hash160, push_item)
-from endpoint_profiles import BASE, effective_terms
+from endpoint_profiles import ANYONE, BASE, cancellation_suffix, effective_terms
 from epic_cbor import decode_payload
 
 ROOT = Path(__file__).resolve().parents[3]
-KEYS = [PrivateKey.from_int(n) for n in range(1, 5)]
+KEYS = [PrivateKey.from_int(n) for n in (3, 2, 5, 4)]
 PAYEE, PAYER, SETTLE, CANCEL = [k.public_key.to_bytes() for k in KEYS]
+C = bytes(range(32)) + bytes.fromhex('07000000')
+REUSABLE = bytes.fromhex('2102b4ade95863bf837bf34550db0adad658b64635edff87bf9b7963ab5e0a51aaeeac')
 ASSET = 'ab' * 32 + '_0'
 NOW = 5000
 COMMON = dict(payee=PAYEE, url='https://pay.example/epic')
@@ -42,19 +45,44 @@ def verify_input(tx, output):
 class ProfileTests(unittest.TestCase):
     def test_every_preexisting_profile_and_unknown_required_fields(self):
         for name, fields, suffix in (
-            ('bsv-pay', COMMON, SWAP),
+            ('bsv-pay', COMMON, REUSABLE),
             ('bsv-invoice', COMMON | INVOICE, MARKER),
             ('1color-invoice', COMMON | INVOICE | {'asset':ASSET}, MARKER),
             ('intrinsic-tip', COMMON | {'assets':['bsv', ASSET]}, b'\x00\x69'),
-            ('expiring-pay', COMMON | {'expires':NOW+1}, SWAP),
+            ('expiring-pay', COMMON | {'expires':NOW+1}, REUSABLE),
             ('legacy-address', {'address':LEGACY}, SWAP),
             ('swap-offer', COMMON | {'give':COLOR, 'want':NATIVE}, SWAP)):
             with self.subTest(profile=name):
                 terms = registration(name, **fields)
-                self.assertEqual(effective_terms(terms, suffix, now=NOW, address_pattern='1'), name)
+                self.assertEqual(effective_terms(terms, suffix, now=NOW, c=C,
+                                                 address_pattern='1'), name)
                 with self.assertRaises(ValueError):
-                    effective_terms(terms | {'unsignedRedirect':PAYEE}, suffix, now=NOW,
+                    effective_terms(terms | {'unsignedRedirect':PAYEE}, suffix, now=NOW, c=C,
                                     address_pattern='1')
+
+    def test_reusable_issuer_cancellation(self):
+        self.assertEqual(cancellation_suffix(PAYEE, C), REUSABLE)
+        tweak = digest(PAYEE, b'2-epic reusable cancellation-AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8HAAAA',
+                       'sha256')
+        child = KEYS[0].add(tweak)
+        self.assertEqual(child.public_key.to_bytes(), REUSABLE[1:-1])
+        for name, fields in (('bsv-pay', {}), ('expiring-pay', {'expires': NOW + 1})):
+            terms = registration(name, **COMMON, **fields)
+            for corrupt in (b'\x51', SWAP, REUSABLE + b'\x51', b'\x4c' + REUSABLE,
+                            cancellation_suffix(PAYER, C), cancellation_suffix(PAYEE, bytes(36))):
+                with self.subTest(profile=name, corrupt=corrupt.hex()), self.assertRaises(ValueError):
+                    effective_terms(terms, corrupt, now=NOW, c=C)
+            with self.assertRaises(ValueError):
+                effective_terms(terms | {'payee': ANYONE}, REUSABLE, now=NOW, c=C)
+            payload = cbor2.dumps({'c': C, 'p': terms}, canonical=True)
+            source = TxOutput(1, Script(push_item(payload) + b'\x75' + REUSABLE))
+            tx = Tx(1, [TxInput(bytes(32), 0, Script(), 0xffffffff)],
+                    [TxOutput(1, Script(b'\x51'))], 0)
+            for signer in (child, KEYS[0], KEYS[1], PrivateKey.from_int(1)):
+                sig = signer.sign(tx.signature_hash(0, 1, source.script_pubkey, SigHash(0x41)),
+                                  hasher=None) + b'\x41'
+                tx.inputs[0].script_sig = Script(push_item(sig))
+                self.assertEqual(verify_input(tx, source), signer is child)
 
     def test_invoice_roles_and_intrinsic_burn_execute(self):
         # Exact marker script participates in the signature digest for each role.
