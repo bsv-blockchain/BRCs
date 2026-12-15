@@ -34,4 +34,5 @@ BRC | Standard
 258  | [Shareable References and a URI Scheme for the Metanet](./0258.md)
 259  | [Address-Bound Ownership Proof with Bitcoin Signed Message](./0259.md)
 261  | [Domain-Separated Signing Preimages for Structured Records](./0261.md)
+266  | [Ephemeral Session Keys](./0266.md)
 369  | [Keyed Content and Conditional Key Release](./0369.md)
