@@ -147,6 +147,7 @@
 * [Bitcoin Script to and from Bitcoin BASIC — a compiler and a decompiler](./scripts/0173.md)
 * [Block-Height Deadline Covenant Templates (OP_PUSH_TX)](./scripts/0215.md)
 * [Quantum-Migration Outputs: A Hidden Hash-Based Key and a Hybrid Spend](./scripts/0260.md)
+* [V Address Encoding for the R1 Comb Vault](./scripts/0380.md)
 
 ## Tokens
 
