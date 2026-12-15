@@ -502,6 +502,7 @@ BRC | Standard
 326  | [Wallet Failure Presentation](./wallet/0326.md)
 369  | [Keyed Content and Conditional Key Release](./peer-to-peer/0369.md)
 370  | [Sealed 1Sat Ordinal Reveal](./tokens/0370.md)
+381  | [Vault-to-Vault Payment Protocol](./payments/0381.md)
 
 
 <br/>
