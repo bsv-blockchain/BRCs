@@ -226,6 +226,7 @@
 * [Deterministic, Recoverable Derivation Values for BRC-29 Payments](./payments/0238.md)
 * [Cross-Chain Atomic Swaps Between Wallets](./payments/0256.md)
 * [Everett Payment and Invoice Code (EPIC)](./payments/0265.md)
+* [Vault-to-Vault Payment Protocol](./payments/0268.md)
 
 ## Peer-to-Peer
 
