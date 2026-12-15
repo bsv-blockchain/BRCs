@@ -498,6 +498,7 @@ BRC | Standard
 264  | [Quantum-Resistant Wallet Hygiene](./wallet/0264.md)
 265  | [Everett Payment and Invoice Code (EPIC)](./payments/0265.md)
 266  | [Ephemeral Session Keys](./peer-to-peer/0266.md)
+267  | [V Address Encoding for the R1 Comb Vault](./scripts/0267.md)
 300  | [Sponsored Onboarding and Wallet Choice](./apps/0300.md)
 325  | [User-Initiated Browser Permission Requests for Wallet Discovery](./wallet/0325.md)
 326  | [Wallet Failure Presentation](./wallet/0326.md)
