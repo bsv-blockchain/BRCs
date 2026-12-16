@@ -500,6 +500,8 @@ BRC | Standard
 266  | [Ephemeral Session Keys](./peer-to-peer/0266.md)
 267  | [V Address Encoding for the R1 Comb Vault](./scripts/0267.md)
 268  | [Vault-to-Vault Payment Protocol](./payments/0268.md)
+269  | [V Address Encoding for the Post-Quantum Wallet Vault](./scripts/0269.md)
+270  | [Vault-to-Vault Payments to Post-Quantum Wallet Outputs](./payments/0270.md)
 300  | [Sponsored Onboarding and Wallet Choice](./apps/0300.md)
 325  | [User-Initiated Browser Permission Requests for Wallet Discovery](./wallet/0325.md)
 326  | [Wallet Failure Presentation](./wallet/0326.md)
