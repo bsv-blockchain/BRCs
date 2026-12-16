@@ -19,3 +19,4 @@ BRC  | Standard
 215  | [Block-Height Deadline Covenant Templates (OP_PUSH_TX)](./0215.md)
 260  | [Quantum-Migration Outputs: A Hidden Hash-Based Key and a Hybrid Spend](./0260.md)
 267  | [V Address Encoding for the R1 Comb Vault](./0267.md)
+269  | [V Address Encoding for the Post-Quantum Wallet Vault](./0269.md)

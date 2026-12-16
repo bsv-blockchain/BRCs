@@ -148,6 +148,7 @@
 * [Block-Height Deadline Covenant Templates (OP_PUSH_TX)](./scripts/0215.md)
 * [Quantum-Migration Outputs: A Hidden Hash-Based Key and a Hybrid Spend](./scripts/0260.md)
 * [V Address Encoding for the R1 Comb Vault](./scripts/0267.md)
+* [V Address Encoding for the Post-Quantum Wallet Vault](./scripts/0269.md)
 
 ## Tokens
 
@@ -227,6 +228,7 @@
 * [Cross-Chain Atomic Swaps Between Wallets](./payments/0256.md)
 * [Everett Payment and Invoice Code (EPIC)](./payments/0265.md)
 * [Vault-to-Vault Payment Protocol](./payments/0268.md)
+* [Vault-to-Vault Payments to Post-Quantum Wallet Outputs](./payments/0270.md)
 
 ## Peer-to-Peer
 
