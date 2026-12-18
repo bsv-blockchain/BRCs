@@ -25,6 +25,11 @@
 * [Consent Envelope: Verifiable Multi-Party Document Signing with On-Chain Signing Order](./apps/0222.md)
 * [Block Media Format (BMF) — Composable On-Chain Audio/Video](./apps/0224.md)
 * [Frictionless On-Chain Onboarding via Pre-Funded Claimable Tokens](./apps/0227.md)
+* [Connected App Catalogs](./apps/0241.md)
+* [Safety Labels for Connected Apps](./apps/0242.md)
+* [Recommendations from People You Know](./apps/0243.md)
+* [Pinned Builds for Connected Apps](./apps/0244.md)
+* [Opening What a Wallet Holds with Connected Apps](./apps/0245.md)
 * [Sponsored Onboarding and Wallet Choice](./apps/0300.md)
 
 ## Wallet
@@ -76,8 +81,11 @@
 * [Wallet Permission Prompt Liveness Contract](./wallet/0219.md)
 * [Deterministic, Order-Independent Coin Selection for Privacy Wallets](./wallet/0221.md)
 * [Wallet-Native Elliptic Curve Point Multiplication as a BRC-98 Module](./wallet/0229.md)
+* [Wallet-Native Sigma-Protocol Proofs as a BRC-98 Module](./wallet/0230.md)
 * [Vault Account Holding Across Devices](./wallet/0249.md)
 * [Device Login and Recovery](./wallet/0250.md)
+* [Wallet Version Strings with Capability Flags](./wallet/0263.md)
+* [Quantum-Resistant Wallet Hygiene](./wallet/0264.md)
 * [User-Initiated Browser Permission Requests for Wallet Discovery](./wallet/0325.md)
 * [Wallet Failure Presentation](./wallet/0326.md)
 
@@ -119,8 +127,10 @@
 * [Multicast Shard Domain Partitioning and the BEEF Object Plane](./transactions/0148.md)
 * [Multicast BEEF Object Frame Format](./transactions/0149.md)
 * [Outpoint BEEF](./transactions/0158.md)
+* [Multicast Topic Interest Protocol](./transactions/0223.md)
 * [Subject BEEF](./transactions/0233.md)
 * [Payment Evidence Statements for BREAD and BEEF](./transactions/0237.md)
+* [Merkle Path Verification Rules for SPV Verifiers](./transactions/0240.md)
 
 ## Scripts
 
@@ -136,6 +146,9 @@
 * [Bitcoin Script ASM Format](./scripts/0106.md)
 * [Bitcoin Script to and from Bitcoin BASIC — a compiler and a decompiler](./scripts/0173.md)
 * [Block-Height Deadline Covenant Templates (OP_PUSH_TX)](./scripts/0215.md)
+* [Quantum-Migration Outputs: A Hidden Hash-Based Key and a Hybrid Spend](./scripts/0260.md)
+* [V Address Encoding for the R1 Comb Vault](./scripts/0267.md)
+* [V Address Encoding for the Post-Quantum Wallet Vault](./scripts/0269.md)
 
 ## Tokens
 
@@ -211,7 +224,11 @@
 * [1Color Offline Peer-to-Peer Payments](./payments/0175.md)
 * [Unlinkable Payments under the Identity Paradigm](./payments/0228.md)
 * [Paymail Public Profile Lookup](./payments/0235.md)
+* [Deterministic, Recoverable Derivation Values for BRC-29 Payments](./payments/0238.md)
 * [Cross-Chain Atomic Swaps Between Wallets](./payments/0256.md)
+* [Everett Payment and Invoice Code (EPIC)](./payments/0265.md)
+* [Vault-to-Vault Payment Protocol](./payments/0268.md)
+* [Vault-to-Vault Payments to Post-Quantum Wallet Outputs](./payments/0270.md)
 
 ## Peer-to-Peer
 
@@ -238,9 +255,14 @@
 * [Animated-QR Air-Gap Transport for Arbitrary Payloads (TKQR1)](./peer-to-peer/0225.md)
 * [Binary Encoding for the Message Relay Interface](./peer-to-peer/0231.md)
 * [Unsolicited Transaction Delivery to a BRC-169 Mailbox](./peer-to-peer/0232.md)
+* [Canonical JSON for Signed Objects](./peer-to-peer/0239.md)
 * [Session Upgrade: BRC-33 Messages over WebRTPay](./peer-to-peer/0246.md)
 * [Identity-Key Issuer Attestation](./peer-to-peer/0247.md)
 * [Offline Issuer Identity Packages](./peer-to-peer/0248.md)
+* [Shareable References and a URI Scheme for the Metanet](./peer-to-peer/0258.md)
+* [Address-Bound Ownership Proof with Bitcoin Signed Message](./peer-to-peer/0259.md)
+* [Domain-Separated Signing Preimages for Structured Records](./peer-to-peer/0261.md)
+* [Ephemeral Session Keys](./peer-to-peer/0266.md)
 * [Keyed Content and Conditional Key Release](./peer-to-peer/0369.md)
 
 ## Key Derivation
@@ -285,6 +307,7 @@
 * [Thoughts on Declarative Stewardship](./opinions/0187.md)
 * [Thoughts on Identity, Privacy and Recovery on the Metanet](./opinions/0191.md)
 * [A Shared Schedule for Reducing Free Blockchain Index Coverage](./opinions/0234.md)
+* [What Bitcoin Owes the Person Who Wasn’t There](./opinions/0262.md)
 
 ## State Machines
 
