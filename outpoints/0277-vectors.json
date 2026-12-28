@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "testOnly": true,
+  "exportBase64": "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",
+  "testPassword": "PWS synthetic export only",
+  "plaintextSHA256": "b8380708491e5429e9573882f6f47d43183612af88a672e5ce2b75dcd8f915df",
+  "companionContent": {
+    "format": "wallet-certificate-companion-v1",
+    "exportDigest": "uEiCz6s6_6r16zhOO3IHxsYJPqouKGCThY-3fNIBYPB83FA",
+    "entries": [
+      {
+        "certificateId": 6,
+        "state": "original",
+        "envelope": {
+          "profile": "https://github.com/bsv-blockchain/BRCs/blob/master/peer-to-peer/0203.md#BRC52EnvelopeV1",
+          "certificateBinary": "EREREREREREREREREREREREREREREREREREREREREREsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLALGBH+UQe19bTBFQG6VwHzYXHeOS4zvPKerrAm5XHCe5QL5MIoBkljDEEk0T4X4nVIptTHIRYNvmbCGAfETvOA2+UREREREREREREREREREREREREREREREREREREREREREAQIFZW1haWxgNk9OczFCZVJGWWoxYzNDcEZsVXBDVVc4akZzdXlmRTFram96NmFFdGlUelEvTlZyK2FlZjN6MjdhZW1MbW1uN1RBY1AzNkxxL0hMS1ovbFhKVTNaMzRnNDI5SVFTdVE9DXF1YWxpZmljYXRpb25IOENHL3VITk5wS1JPaW9GbzB2dy9UTkhyZU9SYjRGRG9Bc0d0MnhJZjBLM2VLYzE1RHlNbjdWR3lDeEFHajFPTnpWaWhRL1orMEUCIQDq9oWK+3gT1ephmf/QP5ZFdCdRIxtiTyIc6y3/OJPixgIgES5o6Mdt9JECynbxWtNC0POtYST9tq7ZtqwrcWRpGRA=",
+          "credential": {
+            "@context": [
+              "https://www.w3.org/ns/credentials/v2",
+              {
+                "@protected": true,
+                "brc": {
+                  "@id": "https://github.com/bsv-blockchain/BRCs/blob/master/peer-to-peer/0203.md#",
+                  "@prefix": true
+                },
+                "certificateType": "brc:certificateType",
+                "serialNumber": "brc:serialNumber",
+                "revocationOutpoint": "brc:revocationOutpoint",
+                "encryptedFields": {
+                  "@id": "brc:encryptedFields",
+                  "@type": "@json"
+                }
+              }
+            ],
+            "type": [
+              "VerifiableCredential",
+              "brc:BRC52EncryptedCertificate"
+            ],
+            "issuer": "did:key:zQ3sheBXCeZNNKcYTSbn3U6mTZD228vEFA753n76azCDQq16g",
+            "credentialSubject": {
+              "id": "did:key:zQ3shajmTb29MxR6htjD79Hdo6vneJLvyKCzZSRcawNWks9JC",
+              "encryptedFields": {
+                "qualification": "8CG/uHNNpKROioFo0vw/TNHreORb4FDoAsGt2xIf0K3eKc15DyMn7VGyCxAGj1ONzVihQ/Z+",
+                "email": "6ONs1BeRFYj1c3CpFlUpCUW8jFsuyfE1kjoz6aEtiTzQ/NVr+aef3z27aemLmmn7TAcP36Lq/HLKZ/lXJU3Z34g429IQSuQ="
+              }
+            },
+            "certificateType": "ERERERERERERERERERERERERERERERERERERERERERE=",
+            "serialNumber": "LCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=",
+            "revocationOutpoint": "4444444444444444444444444444444444444444444444444444444444444444.1",
+            "credentialStatus": {
+              "type": "brc:BRC52OutpointStatus",
+              "revocationOutpoint": "4444444444444444444444444444444444444444444444444444444444444444.1"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "certificateSHA256": "81863c3c21b2da257a74f5d0699ba56fe9d5b11ee12a13d9d113f5cbce1fb779",
+  "receipts": [
+    {
+      "profile": "wallet-export-pws-v1",
+      "resource": "https://storage.example/space/demo/exports/97453fe7-61b7-4a45-9f8b-dc2a596cefa0",
+      "digest": "uEiBjQ-zIi6PzgijkGfoYA754oXjhPw8FlTezldneRy9ubw"
+    },
+    {
+      "profile": "wallet-export-set-v1",
+      "receipt": {
+        "profile": "wallet-export-pws-v1",
+        "resource": "https://store.example/space/demo/exports/b018021e-97fd-4c9c-a6c0-dd450b08e63c",
+        "digest": "uEiCz6s6_6r16zhOO3IHxsYJPqouKGCThY-3fNIBYPB83FA"
+      },
+      "companion": "https://store.example/space/demo/evidence/z19j7PT2MSY7kCEbU63Wrg3gN",
+      "companionDigest": "uEiB4IId6IRSxQ3tntPnFFz6nRse-_EJJUsVLZTGEyQGIMg"
+    },
+    {
+      "profile": "wallet-export-set-v1",
+      "receipt": {
+        "profile": "wallet-export-pws-v1",
+        "resource": "https://new.example/space/demo/exports/dddb0b5b-67c3-40ab-8e26-f7274f450412",
+        "digest": "uEiCz6s6_6r16zhOO3IHxsYJPqouKGCThY-3fNIBYPB83FA"
+      },
+      "companion": "https://new.example/space/demo/evidence/z19ytguitEnJsw83E55EerMvR",
+      "companionDigest": "uEiB4IId6IRSxQ3tntPnFFz6nRse-_EJJUsVLZTGEyQGIMg"
+    }
+  ],
+  "entries": [
+    {
+      "record": {
+        "format": "wallet-export-history-v1",
+        "history": "8201bd9d-be19-4bf1-a3f2-2dce1030fbbe",
+        "sequence": 1,
+        "created": "2026-12-28T12:01:00Z",
+        "receiptDigest": "uEiAnYS7XFkaQS4HqzTBj-dZ6l9se3iVPvr-CTCEvG7uzXw",
+        "previousEntry": null,
+        "previousReceipt": null
+      },
+      "signature": "-GfS0D3CnIa4DYFpUL-6Qbk8RycKfMkXNop48KsQlnKoicgfcz-sxZwH8Y3KwfUbFaaWKmHnZwoEV-dc_Z6rBQ"
+    },
+    {
+      "record": {
+        "format": "wallet-export-history-v1",
+        "history": "8201bd9d-be19-4bf1-a3f2-2dce1030fbbe",
+        "sequence": 2,
+        "created": "2026-12-28T12:02:00Z",
+        "receiptDigest": "uEiD1p5G9f2WaOmnb089Z3INei9UaTPrtwZoaWL8V3HbjMA",
+        "previousEntry": "uEiBUmDF7JYnIZ9qX_8-XtCy3GYHA8kNguX-tobk1QJcFbg",
+        "previousReceipt": "uEiAnYS7XFkaQS4HqzTBj-dZ6l9se3iVPvr-CTCEvG7uzXw"
+      },
+      "signature": "Jeu4jAKcoIE6RxBhIYmo4VsNjsCDlVjzv8F14MT7Xk5L2QnVGkxOk0c8t9j0_RJ3RLkCS6YB0hYJT-X5-kT6Cw"
+    },
+    {
+      "record": {
+        "format": "wallet-export-history-v1",
+        "history": "8201bd9d-be19-4bf1-a3f2-2dce1030fbbe",
+        "sequence": 3,
+        "created": "2026-12-28T12:03:00Z",
+        "receiptDigest": "uEiBr30rwVx3CFV-_XK-Y_b1uXd6lxh41jdTnzDQV1zh8MA",
+        "previousEntry": "uEiDOy90kBrQdPu80UMpbGGLwfWEjPPAutGPdqWqSNMXitw",
+        "previousReceipt": "uEiD1p5G9f2WaOmnb089Z3INei9UaTPrtwZoaWL8V3HbjMA"
+      },
+      "signature": "w-sFyJrQ2g_lgd6UQ7x45WyDB0SlJXEgg4jDlcELf61A2f8ywwBizEOwc6bVhFVVWLMyqGiMRphKp9RY7YjKAw"
+    }
+  ],
+  "checkpoints": [
+    {
+      "history": "8201bd9d-be19-4bf1-a3f2-2dce1030fbbe",
+      "sequence": 1,
+      "entryDigest": "uEiBUmDF7JYnIZ9qX_8-XtCy3GYHA8kNguX-tobk1QJcFbg",
+      "publicKey": "mWjmjVKiCxqME648pupW4pmOqHbHNFl57ovcNl-QWG4"
+    },
+    {
+      "history": "8201bd9d-be19-4bf1-a3f2-2dce1030fbbe",
+      "sequence": 2,
+      "entryDigest": "uEiDOy90kBrQdPu80UMpbGGLwfWEjPPAutGPdqWqSNMXitw",
+      "publicKey": "mWjmjVKiCxqME648pupW4pmOqHbHNFl57ovcNl-QWG4"
+    },
+    {
+      "history": "8201bd9d-be19-4bf1-a3f2-2dce1030fbbe",
+      "sequence": 3,
+      "entryDigest": "uEiBUemrzsZITnQQvEKKerwHIuuMVr00mpeRKoL-qKPF0cQ",
+      "publicKey": "mWjmjVKiCxqME648pupW4pmOqHbHNFl57ovcNl-QWG4"
+    }
+  ],
+  "alternateReceipt": {
+    "profile": "wallet-export-set-v1",
+    "receipt": {
+      "profile": "wallet-export-pws-v1",
+      "resource": "https://alternate.example/space/demo/exports/ce69942d-2966-42bf-9487-f8d5a81e32a8",
+      "digest": "uEiCz6s6_6r16zhOO3IHxsYJPqouKGCThY-3fNIBYPB83FA"
+    },
+    "companion": "https://alternate.example/space/demo/evidence/z1A4KjHPyBtX3tngbJXnj7frm",
+    "companionDigest": "uEiB4IId6IRSxQ3tntPnFFz6nRse-_EJJUsVLZTGEyQGIMg"
+  },
+  "alternateEntry": {
+    "record": {
+      "format": "wallet-export-history-v1",
+      "history": "8201bd9d-be19-4bf1-a3f2-2dce1030fbbe",
+      "sequence": 3,
+      "created": "2026-12-28T12:03:00Z",
+      "receiptDigest": "uEiDdmQ8CX9zaJO0NQFecHSo0mkVl2lZuUkRiAP0snf5S0g",
+      "previousEntry": "uEiDOy90kBrQdPu80UMpbGGLwfWEjPPAutGPdqWqSNMXitw",
+      "previousReceipt": "uEiD1p5G9f2WaOmnb089Z3INei9UaTPrtwZoaWL8V3HbjMA"
+    },
+    "signature": "3F2K7cT9Zx5JHFl2scFu1QcjSi_v3OKoyxILHBW0e6a96bGifU9gRKuFJ-IMrrKQPXVVKL8jtm3W8sELVbRFBg"
+  },
+  "cases": [
+    {
+      "checkpoint": 2,
+      "through": 3,
+      "expect": "advance"
+    },
+    {
+      "checkpoint": 3,
+      "through": 2,
+      "expect": "stale"
+    },
+    {
+      "checkpoint": 2,
+      "through": 3,
+      "alsoSupplyAlternate": true,
+      "expect": "divergent"
+    },
+    {
+      "checkpoint": 3,
+      "through": 3,
+      "replaceLastWithAlternate": true,
+      "expect": "reject"
+    },
+    {
+      "change": "omitCompanion",
+      "expect": "requireExplicitBaseOnlyDecision"
+    },
+    {
+      "change": "targetMainnet",
+      "expect": "refuseMerge"
+    }
+  ]
+}

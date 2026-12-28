@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "testOnly": true,
+  "clock": 1798761660,
+  "verifierTestScalar": 1,
+  "otherTestScalar": 4,
+  "markerContent": {
+    "format": "wallet-collection-v1",
+    "recordFormat": "wallet-credentials-v1",
+    "scope": "user",
+    "collectionId": "55b058b9-08d3-4e10-926e-11dc9ee0737e"
+  },
+  "source": {
+    "pin": {
+      "id": "z1AEHSzpdBNt8VSzn35U6TRjQ",
+      "digest": "gl_xZlKc0y67Fwec_aWPjaVCEcNpuhT8WagH0IkgVBA"
+    },
+    "resourceId": "z19rUUwupmwC6Qb4cDYHtNjjR"
+  },
+  "destination": {
+    "pin": {
+      "id": "z1ADUSvPDnjfeUHYgFJqdQ6C2",
+      "digest": "gl_xZlKc0y67Fwec_aWPjaVCEcNpuhT8WagH0IkgVBA"
+    },
+    "resourceId": "z1AFimBVztztReGgVeyjqVQjn"
+  },
+  "recordContent": {
+    "format": "wallet-credential-v1",
+    "recordId": "42dc924c-5dae-443d-8c92-dcad0c63ad7e",
+    "collectionId": "55b058b9-08d3-4e10-926e-11dc9ee0737e",
+    "envelope": {
+      "profile": "https://github.com/bsv-blockchain/BRCs/blob/master/peer-to-peer/0203.md#BRC52EnvelopeV1",
+      "certificateBinary": "EREREREREREREREREREREREREREREREREREREREREREsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLALGBH+UQe19bTBFQG6VwHzYXHeOS4zvPKerrAm5XHCe5QL5MIoBkljDEEk0T4X4nVIptTHIRYNvmbCGAfETvOA2+UREREREREREREREREREREREREREREREREREREREREREAQIFZW1haWxgNk9OczFCZVJGWWoxYzNDcEZsVXBDVVc4akZzdXlmRTFram96NmFFdGlUelEvTlZyK2FlZjN6MjdhZW1MbW1uN1RBY1AzNkxxL0hMS1ovbFhKVTNaMzRnNDI5SVFTdVE9DXF1YWxpZmljYXRpb25IOENHL3VITk5wS1JPaW9GbzB2dy9UTkhyZU9SYjRGRG9Bc0d0MnhJZjBLM2VLYzE1RHlNbjdWR3lDeEFHajFPTnpWaWhRL1orMEUCIQDq9oWK+3gT1ephmf/QP5ZFdCdRIxtiTyIc6y3/OJPixgIgES5o6Mdt9JECynbxWtNC0POtYST9tq7ZtqwrcWRpGRA=",
+      "credential": {
+        "@context": [
+          "https://www.w3.org/ns/credentials/v2",
+          {
+            "@protected": true,
+            "brc": {
+              "@id": "https://github.com/bsv-blockchain/BRCs/blob/master/peer-to-peer/0203.md#",
+              "@prefix": true
+            },
+            "certificateType": "brc:certificateType",
+            "serialNumber": "brc:serialNumber",
+            "revocationOutpoint": "brc:revocationOutpoint",
+            "encryptedFields": {
+              "@id": "brc:encryptedFields",
+              "@type": "@json"
+            }
+          }
+        ],
+        "type": [
+          "VerifiableCredential",
+          "brc:BRC52EncryptedCertificate"
+        ],
+        "issuer": "did:key:zQ3sheBXCeZNNKcYTSbn3U6mTZD228vEFA753n76azCDQq16g",
+        "credentialSubject": {
+          "id": "did:key:zQ3shajmTb29MxR6htjD79Hdo6vneJLvyKCzZSRcawNWks9JC",
+          "encryptedFields": {
+            "qualification": "8CG/uHNNpKROioFo0vw/TNHreORb4FDoAsGt2xIf0K3eKc15DyMn7VGyCxAGj1ONzVihQ/Z+",
+            "email": "6ONs1BeRFYj1c3CpFlUpCUW8jFsuyfE1kjoz6aEtiTzQ/NVr+aef3z27aemLmmn7TAcP36Lq/HLKZ/lXJU3Z34g429IQSuQ="
+          }
+        },
+        "certificateType": "ERERERERERERERERERERERERERERERERERERERERERE=",
+        "serialNumber": "LCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=",
+        "revocationOutpoint": "4444444444444444444444444444444444444444444444444444444444444444.1",
+        "credentialStatus": {
+          "type": "brc:BRC52OutpointStatus",
+          "revocationOutpoint": "4444444444444444444444444444444444444444444444444444444444444444.1"
+        }
+      }
+    }
+  },
+  "certificateSHA256": "81863c3c21b2da257a74f5d0699ba56fe9d5b11ee12a13d9d113f5cbce1fb779",
+  "submission": {
+    "challenge": {
+      "format": "wallet-evidence-request-v1",
+      "nonce": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+      "issued": 1798761600,
+      "expires": 1798761720,
+      "verifier": "0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+      "subject": "02c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+      "endpoint": "https://course.example/evidence",
+      "purpose": "Verify course membership",
+      "type": "ERERERERERERERERERERERERERERERERERERERERERE=",
+      "fields": [
+        "qualification"
+      ],
+      "grant": null
+    },
+    "envelope": {
+      "profile": "https://github.com/bsv-blockchain/BRCs/blob/master/peer-to-peer/0203.md#BRC52EnvelopeV1",
+      "certificateBinary": "EREREREREREREREREREREREREREREREREREREREREREsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLALGBH+UQe19bTBFQG6VwHzYXHeOS4zvPKerrAm5XHCe5QL5MIoBkljDEEk0T4X4nVIptTHIRYNvmbCGAfETvOA2+UREREREREREREREREREREREREREREREREREREREREREAQIFZW1haWxgNk9OczFCZVJGWWoxYzNDcEZsVXBDVVc4akZzdXlmRTFram96NmFFdGlUelEvTlZyK2FlZjN6MjdhZW1MbW1uN1RBY1AzNkxxL0hMS1ovbFhKVTNaMzRnNDI5SVFTdVE9DXF1YWxpZmljYXRpb25IOENHL3VITk5wS1JPaW9GbzB2dy9UTkhyZU9SYjRGRG9Bc0d0MnhJZjBLM2VLYzE1RHlNbjdWR3lDeEFHajFPTnpWaWhRL1orMEUCIQDq9oWK+3gT1ephmf/QP5ZFdCdRIxtiTyIc6y3/OJPixgIgES5o6Mdt9JECynbxWtNC0POtYST9tq7ZtqwrcWRpGRA=",
+      "credential": {
+        "@context": [
+          "https://www.w3.org/ns/credentials/v2",
+          {
+            "@protected": true,
+            "brc": {
+              "@id": "https://github.com/bsv-blockchain/BRCs/blob/master/peer-to-peer/0203.md#",
+              "@prefix": true
+            },
+            "certificateType": "brc:certificateType",
+            "serialNumber": "brc:serialNumber",
+            "revocationOutpoint": "brc:revocationOutpoint",
+            "encryptedFields": {
+              "@id": "brc:encryptedFields",
+              "@type": "@json"
+            }
+          }
+        ],
+        "type": [
+          "VerifiableCredential",
+          "brc:BRC52EncryptedCertificate"
+        ],
+        "issuer": "did:key:zQ3sheBXCeZNNKcYTSbn3U6mTZD228vEFA753n76azCDQq16g",
+        "credentialSubject": {
+          "id": "did:key:zQ3shajmTb29MxR6htjD79Hdo6vneJLvyKCzZSRcawNWks9JC",
+          "encryptedFields": {
+            "qualification": "8CG/uHNNpKROioFo0vw/TNHreORb4FDoAsGt2xIf0K3eKc15DyMn7VGyCxAGj1ONzVihQ/Z+",
+            "email": "6ONs1BeRFYj1c3CpFlUpCUW8jFsuyfE1kjoz6aEtiTzQ/NVr+aef3z27aemLmmn7TAcP36Lq/HLKZ/lXJU3Z34g429IQSuQ="
+          }
+        },
+        "certificateType": "ERERERERERERERERERERERERERERERERERERERERERE=",
+        "serialNumber": "LCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=",
+        "revocationOutpoint": "4444444444444444444444444444444444444444444444444444444444444444.1",
+        "credentialStatus": {
+          "type": "brc:BRC52OutpointStatus",
+          "revocationOutpoint": "4444444444444444444444444444444444444444444444444444444444444444.1"
+        }
+      },
+      "disclosure": {
+        "subject": "02c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+        "verifier": "0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+        "keyring": {
+          "qualification": "tF9siAwcmBKmevfXa+LMIY1gFeeuNo8d+AvskdQko1vTvTNEs1E2iE/6axELfobnngZQy5yq1Kxc9feZMEqvh+MgMxTGw+bWuXOn9hnb/KM="
+        }
+      }
+    },
+    "agentProof": null
+  },
+  "acknowledgement": {
+    "nonce": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+    "delivered": true
+  },
+  "expect": {
+    "disclosedFields": {
+      "qualification": "member"
+    },
+    "statusWithoutEvidence": "unknown",
+    "admitIfCurrentStatusRequired": false
+  },
+  "negative": [
+    {
+      "change": "addEmailToRequestedFieldsOnly",
+      "expect": "reject"
+    },
+    {
+      "change": "useOtherVerifier",
+      "expect": "decryptionFailure"
+    },
+    {
+      "change": "replayAcceptedSubmission",
+      "expectHTTP": 409
+    },
+    {
+      "change": "acceptSpendOfRevocationOutpoint",
+      "expect": "revoked"
+    },
+    {
+      "change": "removeMasterKeyringBeforePresentation",
+      "expect": "cannotDisclose"
+    }
+  ]
+}

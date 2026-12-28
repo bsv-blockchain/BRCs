@@ -35,4 +35,6 @@ BRC | Standard
 259  | [Address-Bound Ownership Proof with Bitcoin Signed Message](./0259.md)
 261  | [Domain-Separated Signing Preimages for Structured Records](./0261.md)
 266  | [Ephemeral Session Keys](./0266.md)
+279  | [BSV Identity and Authorization Profile for Portable Web Spaces](./0279.md)
+281  | [Portable Credential Storage, Migration and Presentation over PWS](./0281.md)
 369  | [Keyed Content and Conditional Key Release](./0369.md)

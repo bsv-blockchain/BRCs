@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "testOnly": true,
+  "origin": "https://notes.example",
+  "originator": "notes.example",
+  "protocolID": [
+    2,
+    "p spaces v1"
+  ],
+  "keyID": "notes",
+  "counterparty": "self",
+  "seekPermissionOnOpen": true,
+  "open": {
+    "op": "open",
+    "rights": [
+      "read",
+      "write"
+    ]
+  },
+  "openRequestHex": "0b0d6e6f7465732e6578616d706c65020b7020737061636573207631056e6f7465730bffff277b226f70223a226f70656e222c22726967687473223a5b2272656164222c227772697465225d7d01",
+  "openResult": {
+    "ok": true,
+    "handle": "8rJuBxk5T8S2NI3X9x5rTQ",
+    "rights": [
+      "read",
+      "write"
+    ],
+    "scope": "application",
+    "format": "application/octet-stream",
+    "features": [],
+    "maxBytes": 65536
+  },
+  "markerContent": {
+    "format": "wallet-collection-v1",
+    "scope": "application",
+    "origin": "https://notes.example",
+    "collection": "notes",
+    "recordFormat": "application/octet-stream",
+    "nameKey": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8"
+  },
+  "pin": {
+    "id": "z19inwPEW2tBULosfqG97hZd8",
+    "digest": "nzT6POlcJgGig3z29H7Dn_u3YPMU_GG5LiHuFSlo0_0"
+  },
+  "hmacHex": "9c346bc33d51ababd5915c7633784f2093b91443c2ad625e1c605c78e2a73d08",
+  "resourceId": "z1A45fNkAr4d5qynQr4NtE83R",
+  "plaintextDocument": {
+    "content": {
+      "format": "wallet-record-v1",
+      "origin": "https://notes.example",
+      "collection": "notes",
+      "name": "first",
+      "value": "dGVh"
+    },
+    "meta": {
+      "contentType": "application/json"
+    }
+  },
+  "steps": [
+    {
+      "request": {
+        "op": "put",
+        "handle": "8rJuBxk5T8S2NI3X9x5rTQ",
+        "name": "first",
+        "value": "dGVh",
+        "match": null
+      },
+      "http": 201,
+      "responseETag": "\"rev-one\"",
+      "expect": {
+        "ok": true,
+        "etag": "\"rev-one\""
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "handle": "8rJuBxk5T8S2NI3X9x5rTQ",
+        "name": "first"
+      },
+      "http": 200,
+      "responseETag": "\"rev-one\"",
+      "expect": {
+        "ok": true,
+        "value": "dGVh",
+        "etag": "\"rev-one\""
+      }
+    },
+    {
+      "request": {
+        "op": "put",
+        "handle": "8rJuBxk5T8S2NI3X9x5rTQ",
+        "name": "first",
+        "value": "dGVh",
+        "match": null
+      },
+      "http": 412,
+      "expect": {
+        "ok": false,
+        "error": "conflict"
+      }
+    },
+    {
+      "request": {
+        "op": "put",
+        "handle": "8rJuBxk5T8S2NI3X9x5rTQ",
+        "name": "first",
+        "value": "dGVh",
+        "match": "\"rev-one\""
+      },
+      "http": 412,
+      "expect": {
+        "ok": false,
+        "error": "conflict"
+      }
+    },
+    {
+      "request": {
+        "op": "put",
+        "handle": "8rJuBxk5T8S2NI3X9x5rTQ",
+        "name": "first",
+        "value": "dGVh",
+        "match": "W/\"rev-one\""
+      },
+      "http": null,
+      "expect": {
+        "ok": false,
+        "error": "invalid"
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "handle": "8rJuBxk5T8S2NI3X9x5rTQ",
+        "name": "first"
+      },
+      "origin": "https://notes.example:8443",
+      "http": null,
+      "expect": {
+        "ok": false,
+        "error": "closed"
+      }
+    },
+    {
+      "request": {
+        "op": "close",
+        "handle": "8rJuBxk5T8S2NI3X9x5rTQ"
+      },
+      "http": null,
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "handle": "8rJuBxk5T8S2NI3X9x5rTQ",
+        "name": "first"
+      },
+      "http": null,
+      "expect": {
+        "ok": false,
+        "error": "closed"
+      }
+    }
+  ],
+  "deleteCase": {
+    "open": {
+      "op": "open",
+      "rights": [
+        "read",
+        "delete"
+      ]
+    },
+    "openResult": {
+      "ok": true,
+      "handle": "q2h1m0tJWEu8WvKc9uWHxA",
+      "rights": [
+        "read",
+        "delete"
+      ],
+      "scope": "application",
+      "format": "application/octet-stream",
+      "features": [],
+      "maxBytes": 65536
+    },
+    "steps": [
+      {
+        "request": {
+          "op": "get",
+          "handle": "q2h1m0tJWEu8WvKc9uWHxA",
+          "name": "first"
+        },
+        "http": 200,
+        "responseETag": "\"rev-two\"",
+        "expect": {
+          "ok": true,
+          "value": "YQ==",
+          "etag": "\"rev-two\""
+        }
+      },
+      {
+        "request": {
+          "op": "remove",
+          "handle": "q2h1m0tJWEu8WvKc9uWHxA",
+          "name": "first",
+          "match": "\"rev-two\""
+        },
+        "http": 204,
+        "expect": {
+          "ok": true
+        }
+      },
+      {
+        "request": {
+          "op": "get",
+          "handle": "q2h1m0tJWEu8WvKc9uWHxA",
+          "name": "first"
+        },
+        "http": 404,
+        "expect": {
+          "ok": false,
+          "error": "unavailable"
+        }
+      }
+    ]
+  }
+}
