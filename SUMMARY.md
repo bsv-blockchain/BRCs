@@ -265,7 +265,7 @@
 * [Domain-Separated Signing Preimages for Structured Records](./peer-to-peer/0261.md)
 * [Ephemeral Session Keys](./peer-to-peer/0266.md)
 * [BSV Identity and Authorization Profile for Portable Web Spaces](./peer-to-peer/0279.md)
-* [Portable Verifiable Credential Storage and Presentation](./peer-to-peer/0281.md)
+* [Portable Credential Storage, Migration and Presentation over PWS](./peer-to-peer/0281.md)
 * [Keyed Content and Conditional Key Release](./peer-to-peer/0369.md)
 
 ## Key Derivation
@@ -291,7 +291,7 @@
 * [User Wallet Data Format](./outpoints/0038.md)
 * [User Wallet Data Format Encryption Extension](./outpoints/0039.md)
 * [User Wallet Data Synchronization](./outpoints/0040.md)
-* [Portable Wallet Data Exports over Portable Web Spaces](./outpoints/0277.md)
+* [Verified Wallet Backup and Recovery over Portable Web Spaces](./outpoints/0277.md)
 
 ## Opinions
 
