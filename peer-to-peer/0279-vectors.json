@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "testOnly": true,
+  "clock": 1798761660,
+  "controller": "did:key:z6Mkg8Box3te84QeaA171otu2DUZSgM3com4je2ZJPoxuc24",
+  "start": {
+    "format": "wallet-evidence-start-v1",
+    "grant": {
+      "mode": "agent",
+      "recipient": "did:key:z6MkiZWp2G9ccnQMCKDLK2SXQ751BuASxm8xR6HnoP88P4QG",
+      "target": "https://storage.example/space/demo/handbook/",
+      "actions": [
+        "GET"
+      ],
+      "until": 1798762200
+    }
+  },
+  "submission": {
+    "challenge": {
+      "format": "wallet-evidence-request-v1",
+      "nonce": "eP-SepAqZJwXjwvAG9Cr7JhlZDW1pp4Oe5beZABR6Zc",
+      "issued": 1798761600,
+      "expires": 1798761720,
+      "verifier": "0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+      "subject": "02c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+      "endpoint": "https://association.example/evidence",
+      "purpose": "Read the association handbook",
+      "type": null,
+      "fields": [],
+      "grant": {
+        "mode": "agent",
+        "recipient": "did:key:z6MkiZWp2G9ccnQMCKDLK2SXQ751BuASxm8xR6HnoP88P4QG",
+        "target": "https://storage.example/space/demo/handbook/",
+        "actions": [
+          "GET"
+        ],
+        "until": 1798762200
+      }
+    },
+    "envelope": null,
+    "agentProof": "kwKiRHzDVIRDd8ri9L9RAm60OnI/o2KnvpzIRvqrWdJH7wBQZAAzZg7jfkW9FR/IOddWw4hTeMGFca2btTJMCg=="
+  },
+  "agentSigningInputBase64": "cHdzLWFnZW50LWJpbmRpbmctdjEKeyJlbmRwb2ludCI6Imh0dHBzOi8vYXNzb2NpYXRpb24uZXhhbXBsZS9ldmlkZW5jZSIsImV4cGlyZXMiOjE3OTg3NjE3MjAsImZpZWxkcyI6W10sImZvcm1hdCI6IndhbGxldC1ldmlkZW5jZS1yZXF1ZXN0LXYxIiwiZ3JhbnQiOnsiYWN0aW9ucyI6WyJHRVQiXSwibW9kZSI6ImFnZW50IiwicmVjaXBpZW50IjoiZGlkOmtleTp6Nk1raVpXcDJHOWNjblFNQ0tETEsyU1hRNzUxQnVBU3htOHhSNkhub1A4OFA0UUciLCJ0YXJnZXQiOiJodHRwczovL3N0b3JhZ2UuZXhhbXBsZS9zcGFjZS9kZW1vL2hhbmRib29rLyIsInVudGlsIjoxNzk4NzYyMjAwfSwiaXNzdWVkIjoxNzk4NzYxNjAwLCJub25jZSI6ImVQLVNlcEFxWkp3WGp3dkFHOUNyN0pobFpEVzFwcDRPZTViZVpBQlI2WmMiLCJwdXJwb3NlIjoiUmVhZCB0aGUgYXNzb2NpYXRpb24gaGFuZGJvb2siLCJzdWJqZWN0IjoiMDJjNjA0N2Y5NDQxZWQ3ZDZkMzA0NTQwNmU5NWMwN2NkODVjNzc4ZTRiOGNlZjNjYTdhYmFjMDliOTVjNzA5ZWU1IiwidHlwZSI6bnVsbCwidmVyaWZpZXIiOiIwMjc5YmU2NjdlZjlkY2JiYWM1NWEwNjI5NWNlODcwYjA3MDI5YmZjZGIyZGNlMjhkOTU5ZjI4MTViMTZmODE3OTgifQ==",
+  "success": {
+    "nonce": "eP-SepAqZJwXjwvAG9Cr7JhlZDW1pp4Oe5beZABR6Zc",
+    "capability": {
+      "@context": [
+        "https://w3id.org/zcap/v1",
+        "https://w3id.org/security/data-integrity/v2"
+      ],
+      "id": "urn:uuid:76c3a255-ff0e-45bb-af6f-07c5d7f21769",
+      "controller": "did:key:z6MkiZWp2G9ccnQMCKDLK2SXQ751BuASxm8xR6HnoP88P4QG",
+      "parentCapability": "urn:zcap:root:https%3A%2F%2Fstorage.example%2Fspace%2Fdemo%2Fhandbook%2F",
+      "invocationTarget": "https://storage.example/space/demo/handbook/",
+      "expires": "2027-01-01T00:10:00Z",
+      "allowedAction": [
+        "GET"
+      ],
+      "proof": {
+        "type": "DataIntegrityProof",
+        "created": "2027-01-01T00:01:00Z",
+        "verificationMethod": "did:key:z6Mkg8Box3te84QeaA171otu2DUZSgM3com4je2ZJPoxuc24#z6Mkg8Box3te84QeaA171otu2DUZSgM3com4je2ZJPoxuc24",
+        "cryptosuite": "eddsa-jcs-2022",
+        "proofPurpose": "capabilityDelegation",
+        "capabilityChain": [
+          "urn:zcap:root:https%3A%2F%2Fstorage.example%2Fspace%2Fdemo%2Fhandbook%2F"
+        ],
+        "@context": [
+          "https://w3id.org/zcap/v1",
+          "https://w3id.org/security/data-integrity/v2"
+        ],
+        "proofValue": "z3hjwgrfDXhe1xEisHYuTWPtxXa6WsvxQZBDgudYJ2FqzBUStzRViefaW3xrr35JC5Ho6MFF1fh9aCGnnu3AzTfqN"
+      }
+    }
+  },
+  "checks": [
+    {
+      "action": "GET",
+      "target": "https://storage.example/space/demo/handbook/page",
+      "now": 1798761661,
+      "expect": "allow"
+    },
+    {
+      "action": "PUT",
+      "target": "https://storage.example/space/demo/handbook/page",
+      "now": 1798761661,
+      "expect": "deny"
+    },
+    {
+      "action": "GET",
+      "target": "https://storage.example/space/demo/handbook/page",
+      "now": 1798762200,
+      "expect": "deny"
+    }
+  ],
+  "replay": {
+    "http": 409,
+    "body": {
+      "nonce": "eP-SepAqZJwXjwvAG9Cr7JhlZDW1pp4Oe5beZABR6Zc",
+      "replayed": true
+    }
+  },
+  "native": {
+    "discovery": {
+      "version": "0.1",
+      "signatureAlgorithms": [
+        "EdDSA",
+        "ES256K"
+      ],
+      "zcapCryptosuites": [
+        "eddsa-jcs-2022"
+      ],
+      "features": [
+        "secp256k1-invocation-v1"
+      ]
+    },
+    "requiresAdditionalControllerFeature": true,
+    "headers": "(key-id) (created) (expires) (request-target) host capability-invocation pws-request-id",
+    "signingString": "(key-id): did:key:zQ3shVc2UkAfJCdc1TR8E66J85h48P43r93q8jGPkPpjF9Ef9#zQ3shVc2UkAfJCdc1TR8E66J85h48P43r93q8jGPkPpjF9Ef9\n(created): 1798761600\n(expires): 1798761720\n(request-target): get /space/demo/notes/record-first\nhost: storage.example\ncapability-invocation: zcap id=\"urn:zcap:root:https%3A%2F%2Fstorage.example%2Fspace%2Fdemo%2Fnotes%2Frecord-first\",action=\"GET\"\npws-request-id: 25d7ee4f-2737-437e-83cb-3a4ca1c575bf",
+    "sha256": "a6d26cf6ff6b2ed06423fc2acaa3a6f5b1cee17c70691e0f1312faeb59947587",
+    "signature": "YmElr6erY1SctKFq/SsRsstBYXtJ0/m6NotTuIrCT6d8k/3HwjH7m4z4ul1lJVXNukpDICXH1HKb6brYlCVEVA==",
+    "changedMethodValid": false
+  }
+}

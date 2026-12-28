@@ -86,6 +86,7 @@
 * [Device Login and Recovery](./wallet/0250.md)
 * [Wallet Version Strings with Capability Flags](./wallet/0263.md)
 * [Quantum-Resistant Wallet Hygiene](./wallet/0264.md)
+* [Wallet-Mediated Portable Application Storage](./wallet/0278.md)
 * [User-Initiated Browser Permission Requests for Wallet Discovery](./wallet/0325.md)
 * [Wallet Failure Presentation](./wallet/0326.md)
 
@@ -263,6 +264,8 @@
 * [Address-Bound Ownership Proof with Bitcoin Signed Message](./peer-to-peer/0259.md)
 * [Domain-Separated Signing Preimages for Structured Records](./peer-to-peer/0261.md)
 * [Ephemeral Session Keys](./peer-to-peer/0266.md)
+* [BSV Identity and Authorization Profile for Portable Web Spaces](./peer-to-peer/0279.md)
+* [Portable Verifiable Credential Storage and Presentation](./peer-to-peer/0281.md)
 * [Keyed Content and Conditional Key Release](./peer-to-peer/0369.md)
 
 ## Key Derivation
@@ -288,6 +291,7 @@
 * [User Wallet Data Format](./outpoints/0038.md)
 * [User Wallet Data Format Encryption Extension](./outpoints/0039.md)
 * [User Wallet Data Synchronization](./outpoints/0040.md)
+* [Portable Wallet Data Exports over Portable Web Spaces](./outpoints/0277.md)
 
 ## Opinions
 
