@@ -229,6 +229,7 @@
 * [Everett Payment and Invoice Code (EPIC)](./payments/0265.md)
 * [Vault-to-Vault Payment Protocol](./payments/0268.md)
 * [Vault-to-Vault Payments to Post-Quantum Wallet Outputs](./payments/0270.md)
+* [Vault-to-Vault Payments Version 2: Companion Outputs and Compact Messages](./payments/0282.md)
 
 ## Peer-to-Peer
 
