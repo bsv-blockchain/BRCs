@@ -36,3 +36,5 @@ BRC | Standard
 261  | [Domain-Separated Signing Preimages for Structured Records](./0261.md)
 266  | [Ephemeral Session Keys](./0266.md)
 369  | [Keyed Content and Conditional Key Release](./0369.md)
+284  | [BEEF over IP](./0284.md)
+285  | [Certified Addresses on BSV](./0285.md)

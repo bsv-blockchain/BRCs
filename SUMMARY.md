@@ -131,6 +131,8 @@
 * [Subject BEEF](./transactions/0233.md)
 * [Payment Evidence Statements for BREAD and BEEF](./transactions/0237.md)
 * [Merkle Path Verification Rules for SPV Verifiers](./transactions/0240.md)
+* [Internet Postage](./transactions/0283.md)
+* [IP over BEEF](./transactions/0286.md)
 
 ## Scripts
 
@@ -205,6 +207,7 @@
 * [SHIP and SLAP Root-Host Output Eviction Coordination](./overlays/0199.md)
 * [Signed On-Chain Reachability Manifest](./overlays/0211.md)
 * [Proving Service for Bitcoin Native Tokens, 1Sat Ordinals and BSV-21](./overlays/0257.md)
+* [Virtual Networks](./overlays/0288.md)
 
 ## Payments
 
@@ -230,6 +233,7 @@
 * [Vault-to-Vault Payment Protocol](./payments/0268.md)
 * [Vault-to-Vault Payments to Post-Quantum Wallet Outputs](./payments/0270.md)
 * [Vault-to-Vault Payments Version 2: Companion Outputs and Compact Messages](./payments/0282.md)
+* [Payment Channel for Metered Service](./payments/0287.md)
 
 ## Peer-to-Peer
 
@@ -265,6 +269,8 @@
 * [Domain-Separated Signing Preimages for Structured Records](./peer-to-peer/0261.md)
 * [Ephemeral Session Keys](./peer-to-peer/0266.md)
 * [Keyed Content and Conditional Key Release](./peer-to-peer/0369.md)
+* [BEEF over IP](./peer-to-peer/0284.md)
+* [Certified Addresses on BSV](./peer-to-peer/0285.md)
 
 ## Key Derivation
 
