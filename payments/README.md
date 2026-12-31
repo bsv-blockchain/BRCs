@@ -43,3 +43,4 @@ BRC | Standard
 268  | [Vault-to-Vault Payment Protocol](./0268.md)
 270  | [Vault-to-Vault Payments to Post-Quantum Wallet Outputs](./0270.md)
 282  | [Vault-to-Vault Payments Version 2: Companion Outputs and Compact Messages](./0282.md)
+287  | [Payment Channel for Metered Service](./0287.md)

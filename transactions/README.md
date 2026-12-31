@@ -44,3 +44,5 @@ BRC | Standard
 233  | [Subject BEEF](./0233.md)
 237  | [Payment Evidence Statements for BREAD and BEEF](./0237.md)
 240  | [Merkle Path Verification Rules for SPV Verifiers](./0240.md)
+283  | [Internet Postage](./0283.md)
+286  | [IP over BEEF](./0286.md)
