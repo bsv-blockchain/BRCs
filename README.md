@@ -503,6 +503,7 @@ BRC | Standard
 269  | [V Address Encoding for the Post-Quantum Wallet Vault](./scripts/0269.md)
 270  | [Vault-to-Vault Payments to Post-Quantum Wallet Outputs](./payments/0270.md)
 280  | [Digital Product Passport Token Standard](./tokens/0280.md)
+282  | [Vault-to-Vault Payments Version 2: Companion Outputs and Compact Messages](./payments/0282.md)
 300  | [Sponsored Onboarding and Wallet Choice](./apps/0300.md)
 325  | [User-Initiated Browser Permission Requests for Wallet Discovery](./wallet/0325.md)
 326  | [Wallet Failure Presentation](./wallet/0326.md)

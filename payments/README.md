@@ -15,6 +15,7 @@ Current orientation:
 - [BRC-235](./0235.md) adds two Paymail capabilities that resolve `handle@domain` to a self-signed identity profile and back, for BRC-29 payments; a host may serve them without any legacy Paymail capability.
 - [BRC-268](./0268.md) proposes vault-to-vault payments. Today a vault spends only into its owner's default basket. Under BRC-268 the recipient hands the sender a finished vault output as a V address, and the sender pays it from its vault.
 - [BRC-270](./0270.md) extends BRC-268 to Post-Quantum Wallet vault outputs, whose V address (BRC-269) carries only the two key commitments.
+- [BRC-282](./0282.md) extends BRC-268 and BRC-270 with signed marker and record outputs, so a restore finds the payment on the chain, and with compact messages that fit a QR code or a Bluetooth link.
 
 HTTP `402 Payment Required` remains a reserved status code in RFC 9110; these BRCs define ecosystem conventions layered on top of that reserved code.
 
@@ -41,3 +42,4 @@ BRC | Standard
 265  | [Everett Payment and Invoice Code (EPIC)](./0265.md)
 268  | [Vault-to-Vault Payment Protocol](./0268.md)
 270  | [Vault-to-Vault Payments to Post-Quantum Wallet Outputs](./0270.md)
+282  | [Vault-to-Vault Payments Version 2: Companion Outputs and Compact Messages](./0282.md)
