@@ -65,5 +65,6 @@ BRC | Standard
 250  | [Device Login and Recovery](./0250.md)
 263  | [Wallet Version Strings with Capability Flags](./0263.md)
 264  | [Quantum-Resistant Wallet Hygiene](./0264.md)
+290  | [Digital Product Passport Wallet Permissions and Interoperability](./0290.md)
 325  | [User-Initiated Browser Permission Requests for Wallet Discovery](./0325.md)
 326  | [Wallet Failure Presentation](./0326.md)
