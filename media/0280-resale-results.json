@@ -1,0 +1,285 @@
+{
+  "edition": "dpp-resale@3",
+  "assetId": "81435b08fb8fe66c969a17dd16d0a1dfb7846712bea73846e3c647503f2f3d38_0",
+  "publicHistory": "verified",
+  "consent": "incomplete",
+  "spendability": "unknown",
+  "settlement": "unknown",
+  "records": [
+    {
+      "requestId": "issue",
+      "op": "ISSUE",
+      "status": "active",
+      "recordId": "81435b08fb8fe66c969a17dd16d0a1dfb7846712bea73846e3c647503f2f3d38:0",
+      "recordDigest": "3a3229e7dd33f609fe3c2c16000b53b45ac42dc541591ad9ee082c3081e385ff",
+      "holds": [],
+      "findings": [],
+      "acceptance": "undisclosed",
+      "fee": 2,
+      "reviewDigest": "1be1d443a94324fee4ebba92c4932edcf4e276d7f4a9e3787cec33c52a39969f",
+      "bodyDigest": "98b72237f6a4c6c95a3dfea39ce43d045920826bd312e2aed97078cecb83db19",
+      "feeLimitSatoshis": 10,
+      "sizes": {
+        "identifier": 42,
+        "subject": 23,
+        "product": 385,
+        "total": 450
+      },
+      "protocolName": "p color issue 6434323464343533383238353634616162666131643766323838366639306461 3136376535306164653038356464386365633065373932366230393537383431"
+    },
+    {
+      "requestId": "a-to-b",
+      "op": "TRANSFER",
+      "status": "active",
+      "recordId": "1367ce414e38a384598c60eb78a701b319569a401e162949ddf9d6f6000f7125:0",
+      "recordDigest": "63b26bd22a059e4537ba3c184670369f37ec7d8b6663f950ef4fe011fb7e60a1",
+      "holds": [],
+      "findings": [],
+      "acceptance": "undisclosed",
+      "fee": 3,
+      "reviewDigest": "4d71edae795ec4477887657b4125eecb13a918d65fd6ef1681f1e9b96a38f996",
+      "bodyDigest": "0d810e9e523b7699de846a5a3636d76d3e7c38538fdd036258fa343180ca7ecf",
+      "feeLimitSatoshis": 10,
+      "sizes": {
+        "identifier": 42,
+        "subject": 23,
+        "product": 385,
+        "total": 450
+      },
+      "protocolName": "p color 81435b08fb8fe66c969a17dd16d0a1dfb7846712bea73846e3c647503f2f3d38v0 3963303262356337313964363462393265656431333733613636656464303436 6339356136643237373331306536303862356437666531636433383565353661"
+    },
+    {
+      "requestId": "hold",
+      "op": "UPDATE",
+      "status": "inactive",
+      "recordId": "89a7447c1826307780f743a006b9b60842636aeb0008f9e2f97d38568cb50ce1:0",
+      "recordDigest": "4d8c40b859bc88ac25b8bb2fd9d1fd120b8b83c6de26f15d8324fed57310ad67",
+      "holds": [
+        "89a7447c1826307780f743a006b9b60842636aeb0008f9e2f97d38568cb50ce1:0"
+      ],
+      "findings": [],
+      "acceptance": "not-required",
+      "fee": 3,
+      "reviewDigest": "3cc46d1cff9c1d13fc96414ef8e6062845823358d9d2006ac20e2dc8f9affd88",
+      "bodyDigest": "6c4d028c2c2e7c71c8368a339ca9f53cd5bb9273dcfb339adfa7b4bef1ce1b9c",
+      "feeLimitSatoshis": 10,
+      "sizes": {
+        "identifier": 42,
+        "subject": 23,
+        "product": 385,
+        "total": 450
+      },
+      "protocolName": "p color 81435b08fb8fe66c969a17dd16d0a1dfb7846712bea73846e3c647503f2f3d38v0 3835306664303864323639373334616461663936643464396561303133646437 6434303337373433376233663436383565313266346339363361363934636466"
+    },
+    {
+      "requestId": "correction",
+      "op": "UPDATE",
+      "status": "inactive",
+      "recordId": "2c84c5a9ac280652fa329ee919ad3176a7b09833bb1f1762ffbf88c9d9c7d674:0",
+      "recordDigest": "c77138a86d0d61d434b7f14c3cd23c5f6a13de2cf9f9f450351a94f073f5f09a",
+      "holds": [
+        "89a7447c1826307780f743a006b9b60842636aeb0008f9e2f97d38568cb50ce1:0"
+      ],
+      "findings": [],
+      "acceptance": "not-required",
+      "fee": 3,
+      "reviewDigest": "000d01663254949f7097a1c7c2fa8604cba11cc43d8dac5b4195cd55b274dbfa",
+      "bodyDigest": "12d86d67937d56840e7cb80716db730377d1d35d03fd8582320177104ea75d2e",
+      "feeLimitSatoshis": 10,
+      "sizes": {
+        "identifier": 42,
+        "subject": 23,
+        "product": 388,
+        "total": 453
+      },
+      "protocolName": "p color 81435b08fb8fe66c969a17dd16d0a1dfb7846712bea73846e3c647503f2f3d38v0 3265343134316663303136393132643332303939323065313965316661336262 3630626239623239383032373961343965303162643131663264363462356261"
+    },
+    {
+      "requestId": "release",
+      "op": "UPDATE",
+      "status": "active",
+      "recordId": "58429026700594c4ff059bc54aac9e4b04b8dbfdd4b56447fe560bec0247c391:0",
+      "recordDigest": "cca006640ae7bf135f1ff126e34555cca98301d1694bf77f2fdfd4f99f1e7351",
+      "holds": [],
+      "findings": [],
+      "acceptance": "not-required",
+      "fee": 5,
+      "reviewDigest": "cc303e1434f5ecb9b0c131cfdb85fd4145ce3a6da1b1e2b32ed6ae685299e039",
+      "bodyDigest": "07cfd71d22230ed0be3437ea3f166380c738ca345202934ade19213ba332d9f3",
+      "feeLimitSatoshis": 10,
+      "sizes": {
+        "identifier": 42,
+        "subject": 23,
+        "product": 388,
+        "total": 453
+      },
+      "protocolName": "p color 81435b08fb8fe66c969a17dd16d0a1dfb7846712bea73846e3c647503f2f3d38v0 3262623066316333666531643038643236353132313462313765313035353164 3831363634366364326130396335303638316361383632343462663262313836"
+    },
+    {
+      "requestId": "b-to-c",
+      "op": "TRANSFER",
+      "status": "active",
+      "recordId": "286a9d11cbe66c4571ed3b750e92215f0709549a7cbb9013254c0d11e7096c81:0",
+      "recordDigest": "53ea432c8bbe7bb036e4f15765464df028cde8a21496934d0a3183f817a1e281",
+      "holds": [],
+      "findings": [],
+      "acceptance": "undisclosed",
+      "fee": 5,
+      "reviewDigest": "251a919b3ca65da0e2e8c550f62cb2bae8909de247bf0ede20b153c3bf926cc6",
+      "bodyDigest": "c5459131aafe1dd504b97a32c55b8b2e436eea7429b63068cc3a2e6037b99af0",
+      "feeLimitSatoshis": 10,
+      "sizes": {
+        "identifier": 42,
+        "subject": 23,
+        "product": 388,
+        "total": 453
+      },
+      "protocolName": "p color 81435b08fb8fe66c969a17dd16d0a1dfb7846712bea73846e3c647503f2f3d38v0 3830666565613933386535303431656161633964323937386538323165633137 3338356130643237373061373937643532613736366439363961383538336566"
+    }
+  ],
+  "challenges": [
+    {
+      "id": "noConfirmation",
+      "publicHistory": "incomplete",
+      "records": 0,
+      "consent": "incomplete",
+      "reason": "missing-origin"
+    },
+    {
+      "id": "missingParent",
+      "publicHistory": "incomplete",
+      "records": 5,
+      "consent": "incomplete",
+      "reason": "missing-parent"
+    },
+    {
+      "id": "changedReturn",
+      "publicHistory": "broken",
+      "records": 5,
+      "consent": "incomplete",
+      "reason": "bad-spend"
+    },
+    {
+      "id": "wrongParent",
+      "publicHistory": "broken",
+      "records": 5,
+      "consent": "incomplete",
+      "reason": "wrong-parent"
+    },
+    {
+      "id": "looseOnly",
+      "publicHistory": "incomplete",
+      "records": 0,
+      "consent": "incomplete",
+      "reason": "missing-origin"
+    },
+    {
+      "id": "looseWithPin",
+      "publicHistory": "verified",
+      "records": 6,
+      "consent": "incomplete"
+    },
+    {
+      "id": "boundWithPin",
+      "publicHistory": "broken",
+      "records": 0,
+      "consent": "incomplete",
+      "reason": "bad-confirmation"
+    },
+    {
+      "id": "boundWithValidCopy",
+      "publicHistory": "broken",
+      "records": 0,
+      "consent": "incomplete",
+      "reason": "bad-confirmation"
+    },
+    {
+      "id": "looseReceipt",
+      "publicHistory": "verified",
+      "records": 6,
+      "consent": "incomplete"
+    },
+    {
+      "id": "boundReceipt",
+      "publicHistory": "verified",
+      "records": 6,
+      "consent": "broken"
+    },
+    {
+      "id": "otherReview",
+      "publicHistory": "verified",
+      "records": 6,
+      "consent": "incomplete"
+    },
+    {
+      "id": "differentBytes",
+      "publicHistory": "verified",
+      "records": 6,
+      "consent": "incomplete"
+    }
+  ],
+  "possibleSpend": {
+    "network": "test",
+    "source": 6,
+    "transaction": "286a9d11cbe66c4571ed3b750e92215f0709549a7cbb9013254c0d11e7096c81",
+    "input": 0,
+    "outpoint": "58429026700594c4ff059bc54aac9e4b04b8dbfdd4b56447fe560bec0247c391:0",
+    "state": "unresolved"
+  },
+  "sizes": {
+    "issuePadding": 60990,
+    "correctionPadding": 60987,
+    "cases": [
+      {
+        "id": "issueLimit",
+        "identifier": 42,
+        "subject": 23,
+        "product": 61375,
+        "total": 61440,
+        "fits": true
+      },
+      {
+        "id": "issueOver",
+        "identifier": 42,
+        "subject": 23,
+        "product": 61376,
+        "total": 61441,
+        "fits": false
+      },
+      {
+        "id": "correctionLimit",
+        "identifier": 42,
+        "subject": 23,
+        "product": 61375,
+        "total": 61440,
+        "fits": true
+      },
+      {
+        "id": "correctionOver",
+        "identifier": 42,
+        "subject": 23,
+        "product": 61376,
+        "total": 61441,
+        "fits": false
+      },
+      {
+        "id": "identifierLimit",
+        "identifier": 800,
+        "subject": 23,
+        "product": 385,
+        "total": 1208,
+        "fits": true
+      },
+      {
+        "id": "identifierOver",
+        "identifier": 801,
+        "subject": 23,
+        "product": 385,
+        "total": 1209,
+        "fits": false
+      }
+    ],
+    "ceiling": 63194,
+    "spare": 2341
+  }
+}
